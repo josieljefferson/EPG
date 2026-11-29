@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:18:59.985640-03:00",
+  "generated_at": "2026-11-29T19:40:28.469511-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -62,9 +62,9 @@
     "with_programs": 53
   },
   "programs": {
-    "total": 2165,
+    "total": 2162,
     "by_source": {
-      "fallback": 2165
+      "fallback": 2162
     },
     "by_channel": {
       "Band.br": 20,
@@ -75,7 +75,7 @@
       "Cancaonova.br": 35,
       "DiscoveryChannel.br": 25,
       "ESPN.br": 18,
-      "ESPN2.br": 198,
+      "ESPN2.br": 197,
       "ESPN3.br": 173,
       "ESPN4.br": 205,
       "ESPN5.br": 186,
@@ -114,7 +114,7 @@
       "TVCidadeVerde.br": 11,
       "TVClube.br": 18,
       "TVCultura.br": 28,
-      "TVJustica.br": 151,
+      "TVJustica.br": 149,
       "TVSenado.br": 160,
       "VenusTV.br": 17,
       "Viva.br": 29,
@@ -1924,7 +1924,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 198,
+      "programs": 197,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -1957,7 +1957,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 198,
+      "programs": 197,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2254,7 +2254,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 151,
+      "programs": 149,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
@@ -2287,7 +2287,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 151,
+      "programs": 149,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
