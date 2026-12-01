@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:37:49.612308-03:00",
+  "generated_at": "2026-12-01T02:59:55.348730-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -62,9 +62,9 @@
     "with_programs": 53
   },
   "programs": {
-    "total": 2158,
+    "total": 2155,
     "by_source": {
-      "fallback": 2158
+      "fallback": 2155
     },
     "by_channel": {
       "Band.br": 20,
@@ -75,7 +75,7 @@
       "Cancaonova.br": 35,
       "DiscoveryChannel.br": 29,
       "ESPN.br": 16,
-      "ESPN2.br": 189,
+      "ESPN2.br": 186,
       "ESPN3.br": 164,
       "ESPN4.br": 188,
       "ESPN5.br": 170,
@@ -1924,7 +1924,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 189,
+      "programs": 186,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -1957,7 +1957,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 189,
+      "programs": 187,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
