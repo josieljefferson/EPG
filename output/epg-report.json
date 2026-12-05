@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:25:25.119261-03:00",
+  "generated_at": "2026-12-05T19:47:18.365955-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -62,9 +62,9 @@
     "with_programs": 53
   },
   "programs": {
-    "total": 2434,
+    "total": 2435,
     "by_source": {
-      "fallback": 2434
+      "fallback": 2435
     },
     "by_channel": {
       "Band.br": 21,
@@ -78,7 +78,7 @@
       "ESPN2.br": 196,
       "ESPN3.br": 196,
       "ESPN4.br": 201,
-      "ESPN5.br": 206,
+      "ESPN5.br": 207,
       "GETV.br": 6,
       "GloboNews.br": 20,
       "GloboSP.br": 21,
@@ -114,8 +114,8 @@
       "TVCidadeVerde.br": 16,
       "TVClube.br": 21,
       "TVCultura.br": 66,
-      "TVJustica.br": 153,
-      "TVSenado.br": 164,
+      "TVJustica.br": 152,
+      "TVSenado.br": 165,
       "VenusTV.br": 17,
       "Viva.br": 28,
       "sexprive-brasileirinhas.br": 25,
@@ -2122,7 +2122,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 206,
+      "programs": 207,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2155,7 +2155,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 206,
+      "programs": 207,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2254,7 +2254,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 153,
+      "programs": 152,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
@@ -2287,7 +2287,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 153,
+      "programs": 152,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
@@ -2320,7 +2320,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 164,
+      "programs": 165,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
@@ -2353,7 +2353,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 164,
+      "programs": 165,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
