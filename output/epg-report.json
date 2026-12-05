@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:44:50.748428-03:00",
+  "generated_at": "2026-12-05T00:04:29.779176-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -62,23 +62,23 @@
     "with_programs": 52
   },
   "programs": {
-    "total": 2392,
+    "total": 2388,
     "by_source": {
-      "fallback": 2392
+      "fallback": 2388
     },
     "by_channel": {
       "Band.br": 21,
       "BandPiaui.br": 23,
-      "BandSports.br": 26,
+      "BandSports.br": 27,
       "CNNBrasil.br": 25,
       "CanalUOL.br": 19,
       "Cancaonova.br": 40,
       "DiscoveryChannel.br": 28,
       "ESPN.br": 16,
-      "ESPN2.br": 200,
-      "ESPN3.br": 199,
-      "ESPN4.br": 216,
-      "ESPN5.br": 127,
+      "ESPN2.br": 215,
+      "ESPN3.br": 197,
+      "ESPN4.br": 211,
+      "ESPN5.br": 125,
       "GETV.br": 6,
       "GloboNews.br": 15,
       "GloboSP.br": 24,
@@ -92,8 +92,9 @@
       "Premiere2.br": 3,
       "Premiere3.br": 3,
       "Premiere4.br": 3,
+      "Premiere6.br": 3,
       "Premiere7.br": 3,
-      "PremiereClubes.br": 235,
+      "PremiereClubes.br": 234,
       "RecordTV.br": 26,
       "RedeGloboTeresina.br": 24,
       "RedeTV.br": 19,
@@ -112,10 +113,9 @@
       "TVBrasil.br": 55,
       "TVCidadeVerde.br": 18,
       "TVClube.br": 24,
-      "TVCultura.br": 65,
-      "TVJustica.br": 153,
-      "TVSenado.br": 152,
-      "VenusTV.br": 16,
+      "TVCultura.br": 70,
+      "TVJustica.br": 152,
+      "TVSenado.br": 151,
       "Viva.br": 29,
       "sexprive-brasileirinhas.br": 36,
       "tv.assembleia.piaui.br": 82
@@ -383,7 +383,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 26,
+      "programs": 27,
       "url": "https://mi.tv/br/canais/bandsports",
       "error": ""
     },
@@ -394,7 +394,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 26,
+      "programs": 27,
       "url": "https://mi.tv/br/canais/bandsports",
       "error": ""
     },
@@ -712,32 +712,10 @@
       "date": "2026-12-04",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 3,
       "url": "https://mi.tv/br/canais/premiere-6",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Premiere6.br",
-      "channel_name": "PREMIERE 6",
-      "date": "2026-12-04",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/premiere-6: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "Premiere6.br",
-      "channel_name": "PREMIERE 6",
-      "date": "2026-12-04",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/premiere-6: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Premiere6.br",
@@ -745,32 +723,10 @@
       "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 3,
       "url": "https://mi.tv/br/canais/premiere-6",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Premiere6.br",
-      "channel_name": "PREMIERE 6",
-      "date": "2026-12-05",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/premiere-6: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "Premiere6.br",
-      "channel_name": "PREMIERE 6",
-      "date": "2026-12-05",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/premiere-6: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Premiere7.br",
@@ -1417,7 +1373,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 65,
+      "programs": 70,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1428,7 +1384,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 65,
+      "programs": 70,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1900,10 +1856,32 @@
       "date": "2026-12-04",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 16,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/venus-tv-sd",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "VenusTV.br",
+      "channel_name": "VENUS TV",
+      "date": "2026-12-04",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/venus-tv-sd: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+    },
+    {
+      "channel_id": "VenusTV.br",
+      "channel_name": "VENUS TV",
+      "date": "2026-12-04",
+      "source": "meuguia",
+      "priority": 4,
+      "success": false,
+      "programs": 0,
+      "url": "https://meuguia.tv",
+      "error": "https://meuguia.tv/programacao/canal/venus-tv-sd: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
     },
     {
       "channel_id": "VenusTV.br",
@@ -1911,10 +1889,32 @@
       "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 16,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/venus-tv-sd",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "VenusTV.br",
+      "channel_name": "VENUS TV",
+      "date": "2026-12-05",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/venus-tv-sd: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+    },
+    {
+      "channel_id": "VenusTV.br",
+      "channel_name": "VENUS TV",
+      "date": "2026-12-05",
+      "source": "meuguia",
+      "priority": 4,
+      "success": false,
+      "programs": 0,
+      "url": "https://meuguia.tv",
+      "error": "https://meuguia.tv/programacao/canal/venus-tv-sd: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
     },
     {
       "channel_id": "RedeGloboTeresina.br",
@@ -2007,7 +2007,7 @@
     {
       "channel_id": "ESPN3.br",
       "channel_name": "ESPN 3",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2018,7 +2018,7 @@
     {
       "channel_id": "ESPN3.br",
       "channel_name": "ESPN 3",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2029,18 +2029,18 @@
     {
       "channel_id": "ESPN3.br",
       "channel_name": "ESPN 3",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 199,
+      "programs": 197,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
     {
       "channel_id": "ESPN3.br",
       "channel_name": "ESPN 3",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2051,7 +2051,7 @@
     {
       "channel_id": "ESPN3.br",
       "channel_name": "ESPN 3",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2062,18 +2062,18 @@
     {
       "channel_id": "ESPN3.br",
       "channel_name": "ESPN 3",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 199,
+      "programs": 197,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
     {
       "channel_id": "ESPN4.br",
       "channel_name": "ESPN 4",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2084,7 +2084,7 @@
     {
       "channel_id": "ESPN4.br",
       "channel_name": "ESPN 4",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2095,18 +2095,18 @@
     {
       "channel_id": "ESPN4.br",
       "channel_name": "ESPN 4",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 216,
+      "programs": 211,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
     {
       "channel_id": "ESPN4.br",
       "channel_name": "ESPN 4",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2117,7 +2117,7 @@
     {
       "channel_id": "ESPN4.br",
       "channel_name": "ESPN 4",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2128,18 +2128,18 @@
     {
       "channel_id": "ESPN4.br",
       "channel_name": "ESPN 4",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 216,
+      "programs": 211,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
     {
       "channel_id": "ESPN5.br",
       "channel_name": "ESPN 5",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2150,7 +2150,7 @@
     {
       "channel_id": "ESPN5.br",
       "channel_name": "ESPN 5",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2161,18 +2161,18 @@
     {
       "channel_id": "ESPN5.br",
       "channel_name": "ESPN 5",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 127,
+      "programs": 125,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
     {
       "channel_id": "ESPN5.br",
       "channel_name": "ESPN 5",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2183,7 +2183,7 @@
     {
       "channel_id": "ESPN5.br",
       "channel_name": "ESPN 5",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2194,18 +2194,18 @@
     {
       "channel_id": "ESPN5.br",
       "channel_name": "ESPN 5",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 127,
+      "programs": 125,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
     {
       "channel_id": "PremiereClubes.br",
       "channel_name": "PREMIERE CLUBES",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2216,7 +2216,7 @@
     {
       "channel_id": "PremiereClubes.br",
       "channel_name": "PREMIERE CLUBES",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2227,18 +2227,18 @@
     {
       "channel_id": "PremiereClubes.br",
       "channel_name": "PREMIERE CLUBES",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 235,
+      "programs": 234,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
     {
       "channel_id": "PremiereClubes.br",
       "channel_name": "PREMIERE CLUBES",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2249,7 +2249,7 @@
     {
       "channel_id": "PremiereClubes.br",
       "channel_name": "PREMIERE CLUBES",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2260,18 +2260,18 @@
     {
       "channel_id": "PremiereClubes.br",
       "channel_name": "PREMIERE CLUBES",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 235,
+      "programs": 234,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
     {
       "channel_id": "TVJustica.br",
       "channel_name": "TV JUSTIÇA",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2282,7 +2282,7 @@
     {
       "channel_id": "TVJustica.br",
       "channel_name": "TV JUSTIÇA",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2293,18 +2293,18 @@
     {
       "channel_id": "TVJustica.br",
       "channel_name": "TV JUSTIÇA",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 153,
+      "programs": 152,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
     {
       "channel_id": "TVJustica.br",
       "channel_name": "TV JUSTIÇA",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2315,7 +2315,7 @@
     {
       "channel_id": "TVJustica.br",
       "channel_name": "TV JUSTIÇA",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2326,18 +2326,18 @@
     {
       "channel_id": "TVJustica.br",
       "channel_name": "TV JUSTIÇA",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 153,
+      "programs": 152,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
     {
       "channel_id": "TVSenado.br",
       "channel_name": "TV SENADO",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2348,7 +2348,7 @@
     {
       "channel_id": "TVSenado.br",
       "channel_name": "TV SENADO",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2359,18 +2359,18 @@
     {
       "channel_id": "TVSenado.br",
       "channel_name": "TV SENADO",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 152,
+      "programs": 151,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
     {
       "channel_id": "TVSenado.br",
       "channel_name": "TV SENADO",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -2381,7 +2381,7 @@
     {
       "channel_id": "TVSenado.br",
       "channel_name": "TV SENADO",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -2392,18 +2392,18 @@
     {
       "channel_id": "TVSenado.br",
       "channel_name": "TV SENADO",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 152,
+      "programs": 151,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
     {
       "channel_id": "SBTPiaui.br",
       "channel_name": "SBT PIAUÍ",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -2414,7 +2414,7 @@
     {
       "channel_id": "SBTPiaui.br",
       "channel_name": "SBT PIAUÍ",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
