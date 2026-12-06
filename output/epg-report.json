@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:52:15.059017-03:00",
+  "generated_at": "2026-12-06T19:29:15.926901-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -62,9 +62,9 @@
     "with_programs": 53
   },
   "programs": {
-    "total": 2303,
+    "total": 2275,
     "by_source": {
-      "fallback": 2303
+      "fallback": 2275
     },
     "by_channel": {
       "Band.br": 18,
@@ -75,10 +75,10 @@
       "Cancaonova.br": 34,
       "DiscoveryChannel.br": 27,
       "ESPN.br": 18,
-      "ESPN2.br": 195,
-      "ESPN3.br": 191,
-      "ESPN4.br": 197,
-      "ESPN5.br": 200,
+      "ESPN2.br": 189,
+      "ESPN3.br": 181,
+      "ESPN4.br": 194,
+      "ESPN5.br": 194,
       "GETV.br": 7,
       "GloboNews.br": 29,
       "GloboSP.br": 15,
@@ -94,7 +94,7 @@
       "Premiere4.br": 3,
       "Premiere6.br": 5,
       "Premiere7.br": 3,
-      "PremiereClubes.br": 235,
+      "PremiereClubes.br": 233,
       "RecordTV.br": 19,
       "RedeGloboTeresina.br": 15,
       "RedeTV.br": 23,
@@ -115,7 +115,7 @@
       "TVClube.br": 15,
       "TVCultura.br": 28,
       "TVJustica.br": 153,
-      "TVSenado.br": 155,
+      "TVSenado.br": 154,
       "VenusTV.br": 17,
       "Viva.br": 29,
       "sexprive-brasileirinhas.br": 27,
@@ -1924,7 +1924,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 195,
+      "programs": 189,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -1957,7 +1957,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 195,
+      "programs": 189,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -1990,7 +1990,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 191,
+      "programs": 181,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2023,7 +2023,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 191,
+      "programs": 181,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2056,7 +2056,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 197,
+      "programs": 194,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2089,7 +2089,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 197,
+      "programs": 194,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2122,7 +2122,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 200,
+      "programs": 194,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2155,7 +2155,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 200,
+      "programs": 194,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2188,7 +2188,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 235,
+      "programs": 233,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2221,7 +2221,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 235,
+      "programs": 233,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2320,7 +2320,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 155,
+      "programs": 154,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
@@ -2353,7 +2353,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 155,
+      "programs": 154,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
