@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:21:07.150689-03:00",
+  "generated_at": "2026-12-08T22:33:38.616024-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -62,9 +62,9 @@
     "with_programs": 52
   },
   "programs": {
-    "total": 2232,
+    "total": 2227,
     "by_source": {
-      "fallback": 2232
+      "fallback": 2227
     },
     "by_channel": {
       "Band.br": 21,
@@ -75,10 +75,10 @@
       "Cancaonova.br": 37,
       "DiscoveryChannel.br": 27,
       "ESPN.br": 16,
-      "ESPN2.br": 174,
+      "ESPN2.br": 173,
       "ESPN3.br": 166,
-      "ESPN4.br": 172,
-      "ESPN5.br": 169,
+      "ESPN4.br": 170,
+      "ESPN5.br": 167,
       "GETV.br": 6,
       "GloboNews.br": 15,
       "GloboSP.br": 24,
@@ -1945,7 +1945,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 174,
+      "programs": 173,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -1978,7 +1978,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 174,
+      "programs": 173,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2077,7 +2077,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 172,
+      "programs": 170,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2110,7 +2110,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 172,
+      "programs": 170,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2143,7 +2143,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 169,
+      "programs": 167,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2176,7 +2176,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 169,
+      "programs": 167,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
