@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:12:26.553992-03:00",
+  "generated_at": "2026-12-12T22:02:55.469707-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -59,12 +59,12 @@
   ],
   "channels": {
     "configured": 64,
-    "with_programs": 52
+    "with_programs": 53
   },
   "programs": {
-    "total": 2482,
+    "total": 2501,
     "by_source": {
-      "fallback": 2482
+      "fallback": 2501
     },
     "by_channel": {
       "Band.br": 24,
@@ -73,11 +73,12 @@
       "CNNBrasil.br": 25,
       "CanalUOL.br": 29,
       "Cancaonova.br": 28,
+      "DiscoveryChannel.br": 37,
       "ESPN.br": 21,
-      "ESPN2.br": 208,
-      "ESPN3.br": 213,
-      "ESPN4.br": 209,
-      "ESPN5.br": 194,
+      "ESPN2.br": 205,
+      "ESPN3.br": 211,
+      "ESPN4.br": 205,
+      "ESPN5.br": 190,
       "GETV.br": 6,
       "GloboNews.br": 35,
       "GloboSP.br": 21,
@@ -93,7 +94,7 @@
       "Premiere4.br": 3,
       "Premiere6.br": 4,
       "Premiere7.br": 4,
-      "PremiereClubes.br": 233,
+      "PremiereClubes.br": 232,
       "RecordTV.br": 18,
       "RedeGloboTeresina.br": 21,
       "RedeTV.br": 22,
@@ -114,7 +115,7 @@
       "TVClube.br": 21,
       "TVCultura.br": 66,
       "TVJustica.br": 153,
-      "TVSenado.br": 230,
+      "TVSenado.br": 226,
       "VenusTV.br": 17,
       "Viva.br": 31,
       "sexprive-brasileirinhas.br": 25,
@@ -122,9 +123,9 @@
     }
   },
   "attempts": {
-    "total": 208,
-    "successful": 104,
-    "failed": 104
+    "total": 204,
+    "successful": 106,
+    "failed": 98
   },
   "files": {
     "epg": "output/epg.xml",
@@ -1064,32 +1065,10 @@
       "date": "2026-12-12",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 37,
       "url": "https://mi.tv/br/canais/discovery-channel",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "DiscoveryChannel.br",
-      "channel_name": "DISCOVERY CHANNEL",
-      "date": "2026-12-12",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/discovery-channel: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "DiscoveryChannel.br",
-      "channel_name": "DISCOVERY CHANNEL",
-      "date": "2026-12-12",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/discovery-channel: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "DiscoveryChannel.br",
@@ -1097,32 +1076,10 @@
       "date": "2026-12-13",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 37,
       "url": "https://mi.tv/br/canais/discovery-channel",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "DiscoveryChannel.br",
-      "channel_name": "DISCOVERY CHANNEL",
-      "date": "2026-12-13",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/discovery-channel: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "DiscoveryChannel.br",
-      "channel_name": "DISCOVERY CHANNEL",
-      "date": "2026-12-13",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/discovery-channel: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "InvestigacaoDiscovery.br",
@@ -1967,7 +1924,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 208,
+      "programs": 205,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2000,7 +1957,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 208,
+      "programs": 205,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2033,7 +1990,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 213,
+      "programs": 211,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2066,7 +2023,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 213,
+      "programs": 211,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2099,7 +2056,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 209,
+      "programs": 205,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2132,7 +2089,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 209,
+      "programs": 205,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2165,7 +2122,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 194,
+      "programs": 190,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2198,7 +2155,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 194,
+      "programs": 190,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2231,7 +2188,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 233,
+      "programs": 232,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2363,7 +2320,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 230,
+      "programs": 226,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
@@ -2396,7 +2353,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 230,
+      "programs": 226,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
