@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:07:48.948335-03:00",
+  "generated_at": "2026-12-15T20:07:47.610684-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -59,25 +59,26 @@
   ],
   "channels": {
     "configured": 64,
-    "with_programs": 52
+    "with_programs": 53
   },
   "programs": {
-    "total": 2399,
+    "total": 2416,
     "by_source": {
-      "fallback": 2399
+      "fallback": 2416
     },
     "by_channel": {
       "Band.br": 22,
       "BandPiaui.br": 25,
       "BandSports.br": 24,
+      "CNNBrasil.br": 26,
       "CanalUOL.br": 21,
-      "Cancaonova.br": 40,
+      "Cancaonova.br": 39,
       "DiscoveryChannel.br": 20,
       "ESPN.br": 16,
-      "ESPN2.br": 190,
-      "ESPN3.br": 191,
-      "ESPN4.br": 181,
-      "ESPN5.br": 161,
+      "ESPN2.br": 185,
+      "ESPN3.br": 190,
+      "ESPN4.br": 178,
+      "ESPN5.br": 156,
       "GETV.br": 6,
       "GloboNews.br": 15,
       "GloboSP.br": 24,
@@ -93,7 +94,7 @@
       "Premiere4.br": 3,
       "Premiere6.br": 5,
       "Premiere7.br": 3,
-      "PremiereClubes.br": 232,
+      "PremiereClubes.br": 233,
       "RecordTV.br": 25,
       "RedeGloboTeresina.br": 23,
       "RedeTV.br": 19,
@@ -112,9 +113,9 @@
       "TVBrasil.br": 57,
       "TVCidadeVerde.br": 17,
       "TVClube.br": 23,
-      "TVCultura.br": 65,
+      "TVCultura.br": 72,
       "TVJustica.br": 152,
-      "TVSenado.br": 219,
+      "TVSenado.br": 217,
       "VenusTV.br": 16,
       "Viva.br": 30,
       "sexprive-brasileirinhas.br": 35,
@@ -122,9 +123,9 @@
     }
   },
   "attempts": {
-    "total": 208,
-    "successful": 104,
-    "failed": 104
+    "total": 204,
+    "successful": 106,
+    "failed": 98
   },
   "files": {
     "epg": "output/epg.xml",
@@ -163,7 +164,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 40,
+      "programs": 39,
       "url": "https://mi.tv/br/canais/canc-o-nova",
       "error": ""
     },
@@ -174,7 +175,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 40,
+      "programs": 39,
       "url": "https://mi.tv/br/canais/canc-o-nova",
       "error": ""
     },
@@ -1373,7 +1374,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 65,
+      "programs": 72,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1384,7 +1385,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 65,
+      "programs": 72,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1482,32 +1483,10 @@
       "date": "2026-12-15",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 26,
       "url": "https://mi.tv/br/canais/cnn",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "CNNBrasil.br",
-      "channel_name": "CNN BRASIL",
-      "date": "2026-12-15",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/cnn: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "CNNBrasil.br",
-      "channel_name": "CNN BRASIL",
-      "date": "2026-12-15",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/cnn: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "CNNBrasil.br",
@@ -1515,32 +1494,10 @@
       "date": "2026-12-16",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 26,
       "url": "https://mi.tv/br/canais/cnn",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "CNNBrasil.br",
-      "channel_name": "CNN BRASIL",
-      "date": "2026-12-16",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/cnn: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "CNNBrasil.br",
-      "channel_name": "CNN BRASIL",
-      "date": "2026-12-16",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/cnn: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "GloboNews.br",
@@ -1967,7 +1924,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 190,
+      "programs": 185,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2000,7 +1957,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 190,
+      "programs": 185,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2033,7 +1990,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 191,
+      "programs": 190,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2066,7 +2023,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 191,
+      "programs": 190,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2099,7 +2056,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 181,
+      "programs": 178,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2132,7 +2089,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 181,
+      "programs": 178,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2165,7 +2122,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 161,
+      "programs": 156,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2198,7 +2155,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 161,
+      "programs": 156,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2231,7 +2188,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 232,
+      "programs": 233,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2264,7 +2221,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 232,
+      "programs": 233,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2363,7 +2320,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 219,
+      "programs": 217,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
@@ -2396,7 +2353,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 219,
+      "programs": 217,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
