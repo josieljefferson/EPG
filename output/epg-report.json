@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:06:10.716039-03:00",
+  "generated_at": "2026-12-19T06:28:03.152850-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -59,72 +59,73 @@
   ],
   "channels": {
     "configured": 64,
-    "with_programs": 52
+    "with_programs": 53
   },
   "programs": {
-    "total": 2664,
+    "total": 2640,
     "by_source": {
-      "fallback": 2664
+      "fallback": 2640
     },
     "by_channel": {
-      "Band.br": 21,
-      "BandPiaui.br": 24,
-      "BandSports.br": 24,
-      "CNNBrasil.br": 25,
-      "CanalUOL.br": 17,
-      "Cancaonova.br": 41,
-      "DiscoveryChannel.br": 26,
-      "ESPN.br": 17,
+      "Band.br": 23,
+      "BandPiaui.br": 23,
+      "BandSports.br": 17,
+      "CNNBrasil.br": 21,
+      "CanalUOL.br": 30,
+      "Cancaonova.br": 35,
+      "DiscoveryChannel.br": 32,
+      "ESPN.br": 18,
       "ESPN2.br": 208,
       "ESPN3.br": 225,
       "ESPN4.br": 229,
       "ESPN5.br": 209,
       "GETV.br": 6,
-      "GloboNews.br": 17,
-      "GloboSP.br": 24,
-      "InvestigacaoDiscovery.br": 35,
+      "GloboNews.br": 20,
+      "GloboSP.br": 23,
+      "InvestigacaoDiscovery.br": 33,
       "JovemPanNews.br": 13,
+      "MeioNorte.br": 16,
       "MeioNorteHD.br": 16,
-      "Multishow.br": 42,
+      "Multishow.br": 37,
       "Playboy.br": 39,
       "PlayboyHD.br": 39,
       "Premiere2.br": 3,
       "Premiere3.br": 3,
       "Premiere4.br": 3,
-      "Premiere6.br": 5,
-      "Premiere7.br": 3,
+      "Premiere6.br": 4,
+      "Premiere7.br": 4,
       "PremiereClubes.br": 293,
-      "RecordTV.br": 25,
+      "RecordTV.br": 17,
       "RedeGloboTeresina.br": 22,
-      "RedeTV.br": 18,
-      "SBT.br": 16,
-      "SBTNews.br": 11,
+      "RedeTV.br": 22,
+      "SBT.br": 14,
+      "SBTNews.br": 18,
       "SBTPiaui.br": 16,
       "SextremeBrazil.br": 18,
-      "SexyHot.br": 30,
-      "Space.br": 24,
-      "SporTV.br": 24,
+      "SexyHot.br": 32,
+      "Space.br": 21,
+      "SporTV.br": 23,
       "SporTV2.br": 16,
-      "SporTV3.br": 15,
-      "TNT.br": 32,
-      "TVAlvoradaDoSul.br": 23,
-      "TVAntena10.br": 19,
-      "TVBrasil.br": 57,
-      "TVCidadeVerde.br": 18,
-      "TVClube.br": 23,
-      "TVCultura.br": 72,
+      "SporTV3.br": 13,
+      "TNT.br": 24,
+      "TVAlvoradaDoSul.br": 22,
+      "TVAntena10.br": 14,
+      "TVBrasil.br": 58,
+      "TVCidadeVerde.br": 16,
+      "TVClube.br": 22,
+      "TVCultura.br": 63,
       "TVJustica.br": 153,
       "TVSenado.br": 260,
       "VenusTV.br": 17,
       "Viva.br": 30,
-      "sexprive-brasileirinhas.br": 36,
+      "sexprive-brasileirinhas.br": 25,
       "tv.assembleia.piaui.br": 82
     }
   },
   "attempts": {
-    "total": 208,
-    "successful": 104,
-    "failed": 104
+    "total": 204,
+    "successful": 106,
+    "failed": 98
   },
   "files": {
     "epg": "output/epg.xml",
@@ -141,7 +142,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 23,
+      "programs": 22,
       "url": "https://mi.tv/br/canais/tv-clube-hd-1",
       "error": ""
     },
@@ -152,7 +153,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 23,
+      "programs": 22,
       "url": "https://mi.tv/br/canais/tv-clube-hd-1",
       "error": ""
     },
@@ -163,7 +164,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 41,
+      "programs": 35,
       "url": "https://mi.tv/br/canais/canc-o-nova",
       "error": ""
     },
@@ -174,7 +175,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 41,
+      "programs": 35,
       "url": "https://mi.tv/br/canais/canc-o-nova",
       "error": ""
     },
@@ -185,7 +186,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/band-piaui-hd",
       "error": ""
     },
@@ -196,7 +197,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/band-piaui-hd",
       "error": ""
     },
@@ -207,7 +208,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 18,
+      "programs": 16,
       "url": "https://mi.tv/br/canais/tv-cidade-verde-hd",
       "error": ""
     },
@@ -218,7 +219,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 18,
+      "programs": 16,
       "url": "https://mi.tv/br/canais/tv-cidade-verde-hd",
       "error": ""
     },
@@ -229,7 +230,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 19,
+      "programs": 14,
       "url": "https://mi.tv/br/canais/tv-antena-10-hd",
       "error": ""
     },
@@ -240,7 +241,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 19,
+      "programs": 14,
       "url": "https://mi.tv/br/canais/tv-antena-10-hd",
       "error": ""
     },
@@ -251,7 +252,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 30,
+      "programs": 32,
       "url": "https://mi.tv/br/canais/sexy-hot",
       "error": ""
     },
@@ -262,7 +263,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 30,
+      "programs": 32,
       "url": "https://mi.tv/br/canais/sexy-hot",
       "error": ""
     },
@@ -273,7 +274,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 36,
+      "programs": 25,
       "url": "https://mi.tv/br/canais/sexprive-brasileirinhas",
       "error": ""
     },
@@ -284,7 +285,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 36,
+      "programs": 25,
       "url": "https://mi.tv/br/canais/sexprive-brasileirinhas",
       "error": ""
     },
@@ -383,7 +384,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 17,
       "url": "https://mi.tv/br/canais/bandsports",
       "error": ""
     },
@@ -394,7 +395,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 17,
       "url": "https://mi.tv/br/canais/bandsports",
       "error": ""
     },
@@ -405,7 +406,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 17,
+      "programs": 18,
       "url": "https://mi.tv/br/canais/espn",
       "error": ""
     },
@@ -416,7 +417,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 17,
+      "programs": 18,
       "url": "https://mi.tv/br/canais/espn",
       "error": ""
     },
@@ -713,7 +714,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 5,
+      "programs": 4,
       "url": "https://mi.tv/br/canais/premiere-6",
       "error": ""
     },
@@ -724,7 +725,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 5,
+      "programs": 4,
       "url": "https://mi.tv/br/canais/premiere-6",
       "error": ""
     },
@@ -735,7 +736,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 3,
+      "programs": 4,
       "url": "https://mi.tv/br/canais/premiere-7",
       "error": ""
     },
@@ -746,7 +747,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 3,
+      "programs": 4,
       "url": "https://mi.tv/br/canais/premiere-7",
       "error": ""
     },
@@ -823,7 +824,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/sportv",
       "error": ""
     },
@@ -834,7 +835,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/sportv",
       "error": ""
     },
@@ -867,7 +868,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 15,
+      "programs": 13,
       "url": "https://mi.tv/br/canais/sportv-3",
       "error": ""
     },
@@ -878,7 +879,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 15,
+      "programs": 13,
       "url": "https://mi.tv/br/canais/sportv-3",
       "error": ""
     },
@@ -1021,7 +1022,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 21,
       "url": "https://mi.tv/br/canais/space",
       "error": ""
     },
@@ -1032,7 +1033,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 21,
       "url": "https://mi.tv/br/canais/space",
       "error": ""
     },
@@ -1043,7 +1044,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 32,
+      "programs": 24,
       "url": "https://mi.tv/br/canais/tnt",
       "error": ""
     },
@@ -1054,7 +1055,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 32,
+      "programs": 24,
       "url": "https://mi.tv/br/canais/tnt",
       "error": ""
     },
@@ -1065,7 +1066,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 26,
+      "programs": 32,
       "url": "https://mi.tv/br/canais/discovery-channel",
       "error": ""
     },
@@ -1076,7 +1077,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 26,
+      "programs": 32,
       "url": "https://mi.tv/br/canais/discovery-channel",
       "error": ""
     },
@@ -1087,7 +1088,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 35,
+      "programs": 33,
       "url": "https://mi.tv/br/canais/investigacao-discovery",
       "error": ""
     },
@@ -1098,7 +1099,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 35,
+      "programs": 33,
       "url": "https://mi.tv/br/canais/investigacao-discovery",
       "error": ""
     },
@@ -1109,7 +1110,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 21,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/band",
       "error": ""
     },
@@ -1120,7 +1121,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 21,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/band",
       "error": ""
     },
@@ -1197,7 +1198,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/globo-sp",
       "error": ""
     },
@@ -1208,7 +1209,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/globo-sp",
       "error": ""
     },
@@ -1219,7 +1220,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 25,
+      "programs": 17,
       "url": "https://mi.tv/br/canais/record",
       "error": ""
     },
@@ -1230,7 +1231,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 25,
+      "programs": 17,
       "url": "https://mi.tv/br/canais/record",
       "error": ""
     },
@@ -1241,7 +1242,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 18,
+      "programs": 22,
       "url": "https://mi.tv/br/canais/rede-tv",
       "error": ""
     },
@@ -1252,7 +1253,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 18,
+      "programs": 22,
       "url": "https://mi.tv/br/canais/rede-tv",
       "error": ""
     },
@@ -1263,7 +1264,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 16,
+      "programs": 14,
       "url": "https://mi.tv/br/canais/sbt",
       "error": ""
     },
@@ -1274,7 +1275,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 16,
+      "programs": 14,
       "url": "https://mi.tv/br/canais/sbt",
       "error": ""
     },
@@ -1351,7 +1352,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 57,
+      "programs": 58,
       "url": "https://mi.tv/br/canais/tv-brasil",
       "error": ""
     },
@@ -1362,7 +1363,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 57,
+      "programs": 58,
       "url": "https://mi.tv/br/canais/tv-brasil",
       "error": ""
     },
@@ -1373,7 +1374,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 72,
+      "programs": 63,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1384,7 +1385,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 72,
+      "programs": 63,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1461,7 +1462,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 17,
+      "programs": 30,
       "url": "https://mi.tv/br/canais/canal-uol",
       "error": ""
     },
@@ -1472,7 +1473,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 17,
+      "programs": 30,
       "url": "https://mi.tv/br/canais/canal-uol",
       "error": ""
     },
@@ -1483,7 +1484,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 25,
+      "programs": 21,
       "url": "https://mi.tv/br/canais/cnn",
       "error": ""
     },
@@ -1494,7 +1495,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 25,
+      "programs": 21,
       "url": "https://mi.tv/br/canais/cnn",
       "error": ""
     },
@@ -1505,7 +1506,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 17,
+      "programs": 20,
       "url": "https://mi.tv/br/canais/globo-news",
       "error": ""
     },
@@ -1516,7 +1517,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 17,
+      "programs": 20,
       "url": "https://mi.tv/br/canais/globo-news",
       "error": ""
     },
@@ -1615,7 +1616,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 11,
+      "programs": 18,
       "url": "https://mi.tv/br/canais/sbt-news",
       "error": ""
     },
@@ -1626,7 +1627,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 11,
+      "programs": 18,
       "url": "https://mi.tv/br/canais/sbt-news",
       "error": ""
     },
@@ -1637,7 +1638,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 42,
+      "programs": 37,
       "url": "https://mi.tv/br/canais/multishow-hd",
       "error": ""
     },
@@ -1648,7 +1649,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 42,
+      "programs": 37,
       "url": "https://mi.tv/br/canais/multishow-hd",
       "error": ""
     },
@@ -1747,7 +1748,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 23,
+      "programs": 22,
       "url": "https://mi.tv/br/canais/tv-alvorada-do-sul-hd",
       "error": ""
     },
@@ -1758,7 +1759,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 23,
+      "programs": 22,
       "url": "https://mi.tv/br/canais/tv-alvorada-do-sul-hd",
       "error": ""
     },
@@ -1768,32 +1769,10 @@
       "date": "2026-12-19",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 16,
       "url": "https://mi.tv/br/canais/meio-norte",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "MeioNorte.br",
-      "channel_name": "MEIO NORTE",
-      "date": "2026-12-19",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/meio-norte: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "MeioNorte.br",
-      "channel_name": "MEIO NORTE",
-      "date": "2026-12-19",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/meio-norte: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "MeioNorte.br",
@@ -1801,32 +1780,10 @@
       "date": "2026-12-20",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 16,
       "url": "https://mi.tv/br/canais/meio-norte",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "MeioNorte.br",
-      "channel_name": "MEIO NORTE",
-      "date": "2026-12-20",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/meio-norte: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "MeioNorte.br",
-      "channel_name": "MEIO NORTE",
-      "date": "2026-12-20",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/meio-norte: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "MeioNorteHD.br",
