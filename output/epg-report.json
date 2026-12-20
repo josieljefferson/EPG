@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:17:54.191016-03:00",
+  "generated_at": "2026-12-20T16:19:37.271533-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -62,9 +62,9 @@
     "with_programs": 53
   },
   "programs": {
-    "total": 2521,
+    "total": 2509,
     "by_source": {
-      "fallback": 2521
+      "fallback": 2509
     },
     "by_channel": {
       "Band.br": 21,
@@ -75,10 +75,10 @@
       "Cancaonova.br": 35,
       "DiscoveryChannel.br": 29,
       "ESPN.br": 16,
-      "ESPN2.br": 201,
-      "ESPN3.br": 218,
-      "ESPN4.br": 222,
-      "ESPN5.br": 204,
+      "ESPN2.br": 200,
+      "ESPN3.br": 212,
+      "ESPN4.br": 219,
+      "ESPN5.br": 202,
       "GETV.br": 7,
       "GloboNews.br": 31,
       "GloboSP.br": 15,
@@ -1924,7 +1924,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 201,
+      "programs": 200,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -1957,7 +1957,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 201,
+      "programs": 200,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -1990,7 +1990,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 218,
+      "programs": 212,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2023,7 +2023,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 218,
+      "programs": 212,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2056,7 +2056,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 222,
+      "programs": 219,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2089,7 +2089,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 222,
+      "programs": 219,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2122,7 +2122,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 204,
+      "programs": 202,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2155,7 +2155,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 204,
+      "programs": 202,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
