@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:02:23.989913-03:00",
+  "generated_at": "2026-12-22T18:26:35.870875-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -59,12 +59,12 @@
   ],
   "channels": {
     "configured": 64,
-    "with_programs": 53
+    "with_programs": 52
   },
   "programs": {
-    "total": 2550,
+    "total": 2468,
     "by_source": {
-      "fallback": 2550
+      "fallback": 2468
     },
     "by_channel": {
       "Band.br": 22,
@@ -118,14 +118,13 @@
       "TVSenado.br": 231,
       "VenusTV.br": 17,
       "Viva.br": 30,
-      "sexprive-brasileirinhas.br": 35,
-      "tv.assembleia.piaui.br": 82
+      "sexprive-brasileirinhas.br": 35
     }
   },
   "attempts": {
-    "total": 204,
-    "successful": 106,
-    "failed": 98
+    "total": 206,
+    "successful": 104,
+    "failed": 102
   },
   "files": {
     "epg": "output/epg.xml",
@@ -339,10 +338,21 @@
       "date": "2026-12-22",
       "source": "alepi",
       "priority": 3,
-      "success": true,
-      "programs": 82,
+      "success": false,
+      "programs": 0,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": ""
+      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "channel_id": "tv.assembleia.piaui.br",
+      "channel_name": "TV ASSEMBLEIA PI",
+      "date": "2026-12-22",
+      "source": "meuguia",
+      "priority": 4,
+      "success": false,
+      "programs": 0,
+      "url": "https://meuguia.tv",
+      "error": "https://meuguia.tv/programacao/canal/tv-assembleia-pi: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
     },
     {
       "channel_id": "tv.assembleia.piaui.br",
@@ -372,10 +382,21 @@
       "date": "2026-12-23",
       "source": "alepi",
       "priority": 3,
-      "success": true,
-      "programs": 82,
+      "success": false,
+      "programs": 0,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": ""
+      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "channel_id": "tv.assembleia.piaui.br",
+      "channel_name": "TV ASSEMBLEIA PI",
+      "date": "2026-12-23",
+      "source": "meuguia",
+      "priority": 4,
+      "success": false,
+      "programs": 0,
+      "url": "https://meuguia.tv",
+      "error": "https://meuguia.tv/programacao/canal/tv-assembleia-pi: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
     },
     {
       "channel_id": "BandSports.br",
