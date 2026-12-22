@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:01:29.790489-03:00",
+  "generated_at": "2026-12-22T07:24:13.089272-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -59,12 +59,12 @@
   ],
   "channels": {
     "configured": 64,
-    "with_programs": 52
+    "with_programs": 53
   },
   "programs": {
-    "total": 2560,
+    "total": 2571,
     "by_source": {
-      "fallback": 2560
+      "fallback": 2571
     },
     "by_channel": {
       "Band.br": 22,
@@ -75,7 +75,7 @@
       "Cancaonova.br": 40,
       "DiscoveryChannel.br": 25,
       "ESPN.br": 17,
-      "ESPN2.br": 192,
+      "ESPN2.br": 200,
       "ESPN3.br": 212,
       "ESPN4.br": 228,
       "ESPN5.br": 208,
@@ -91,6 +91,7 @@
       "PlayboyHD.br": 39,
       "Premiere2.br": 3,
       "Premiere3.br": 3,
+      "Premiere4.br": 3,
       "Premiere6.br": 3,
       "Premiere7.br": 3,
       "PremiereClubes.br": 294,
@@ -122,9 +123,9 @@
     }
   },
   "attempts": {
-    "total": 208,
-    "successful": 104,
-    "failed": 104
+    "total": 204,
+    "successful": 106,
+    "failed": 98
   },
   "files": {
     "epg": "output/epg.xml",
@@ -624,32 +625,10 @@
       "date": "2026-12-22",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 3,
       "url": "https://mi.tv/br/canais/premiere-4",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Premiere4.br",
-      "channel_name": "PREMIERE 4",
-      "date": "2026-12-22",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/premiere-4: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "Premiere4.br",
-      "channel_name": "PREMIERE 4",
-      "date": "2026-12-22",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/premiere-4: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Premiere4.br",
@@ -657,32 +636,10 @@
       "date": "2026-12-23",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 3,
       "url": "https://mi.tv/br/canais/premiere-4",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Premiere4.br",
-      "channel_name": "PREMIERE 4",
-      "date": "2026-12-23",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/premiere-4: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "Premiere4.br",
-      "channel_name": "PREMIERE 4",
-      "date": "2026-12-23",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/premiere-4: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Premiere5.br",
@@ -1967,7 +1924,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 192,
+      "programs": 200,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2000,7 +1957,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 192,
+      "programs": 200,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
