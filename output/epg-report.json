@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:42:21.050149-03:00",
+  "generated_at": "2026-12-24T18:04:03.106293-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -94,7 +94,7 @@
       "Premiere4.br": 3,
       "Premiere6.br": 3,
       "Premiere7.br": 3,
-      "PremiereClubes.br": 297,
+      "PremiereClubes.br": 296,
       "RecordTV.br": 23,
       "RedeGloboTeresina.br": 21,
       "RedeTV.br": 19,
@@ -114,7 +114,7 @@
       "TVCidadeVerde.br": 17,
       "TVClube.br": 21,
       "TVCultura.br": 70,
-      "TVJustica.br": 58,
+      "TVJustica.br": 59,
       "TVSenado.br": 212,
       "VenusTV.br": 17,
       "Viva.br": 31,
@@ -2188,7 +2188,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 297,
+      "programs": 296,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2221,7 +2221,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 297,
+      "programs": 296,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2254,7 +2254,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 58,
+      "programs": 59,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
@@ -2287,7 +2287,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 58,
+      "programs": 59,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
