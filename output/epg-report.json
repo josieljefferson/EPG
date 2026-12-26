@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:32:10.363973-03:00",
+  "generated_at": "2026-12-26T16:54:22.414859-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -62,9 +62,9 @@
     "with_programs": 53
   },
   "programs": {
-    "total": 2449,
+    "total": 2448,
     "by_source": {
-      "fallback": 2449
+      "fallback": 2448
     },
     "by_channel": {
       "Band.br": 20,
@@ -78,7 +78,7 @@
       "ESPN2.br": 207,
       "ESPN3.br": 215,
       "ESPN4.br": 222,
-      "ESPN5.br": 211,
+      "ESPN5.br": 210,
       "GETV.br": 6,
       "GloboNews.br": 20,
       "GloboSP.br": 22,
@@ -2122,7 +2122,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 211,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2155,7 +2155,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 211,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
