@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:54:22.414859-03:00",
+  "generated_at": "2026-12-26T21:33:37.338598-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -62,9 +62,9 @@
     "with_programs": 53
   },
   "programs": {
-    "total": 2448,
+    "total": 2427,
     "by_source": {
-      "fallback": 2448
+      "fallback": 2427
     },
     "by_channel": {
       "Band.br": 20,
@@ -75,10 +75,10 @@
       "Cancaonova.br": 37,
       "DiscoveryChannel.br": 31,
       "ESPN.br": 20,
-      "ESPN2.br": 207,
-      "ESPN3.br": 215,
-      "ESPN4.br": 222,
-      "ESPN5.br": 210,
+      "ESPN2.br": 205,
+      "ESPN3.br": 212,
+      "ESPN4.br": 218,
+      "ESPN5.br": 204,
       "GETV.br": 6,
       "GloboNews.br": 20,
       "GloboSP.br": 22,
@@ -94,7 +94,7 @@
       "Premiere4.br": 3,
       "Premiere6.br": 4,
       "Premiere7.br": 4,
-      "PremiereClubes.br": 291,
+      "PremiereClubes.br": 290,
       "RecordTV.br": 17,
       "RedeGloboTeresina.br": 23,
       "RedeTV.br": 20,
@@ -114,8 +114,8 @@
       "TVCidadeVerde.br": 16,
       "TVClube.br": 23,
       "TVCultura.br": 65,
-      "TVJustica.br": 26,
-      "TVSenado.br": 203,
+      "TVJustica.br": 23,
+      "TVSenado.br": 201,
       "VenusTV.br": 17,
       "Viva.br": 30,
       "sexprive-brasileirinhas.br": 25,
@@ -1924,7 +1924,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 207,
+      "programs": 205,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -1957,7 +1957,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 207,
+      "programs": 205,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -1990,7 +1990,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 215,
+      "programs": 212,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2023,7 +2023,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 215,
+      "programs": 212,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2056,7 +2056,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 222,
+      "programs": 218,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2089,7 +2089,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 222,
+      "programs": 218,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2122,7 +2122,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 210,
+      "programs": 204,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2155,7 +2155,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 210,
+      "programs": 204,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2188,7 +2188,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 291,
+      "programs": 290,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2221,7 +2221,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 291,
+      "programs": 290,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2254,7 +2254,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 26,
+      "programs": 23,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
@@ -2287,7 +2287,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 26,
+      "programs": 24,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
@@ -2320,7 +2320,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 203,
+      "programs": 201,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
@@ -2353,7 +2353,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 203,
+      "programs": 201,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
