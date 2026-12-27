@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:57:13.387234-03:00",
+  "generated_at": "2026-12-27T07:18:53.112866-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -59,12 +59,12 @@
   ],
   "channels": {
     "configured": 64,
-    "with_programs": 52
+    "with_programs": 53
   },
   "programs": {
-    "total": 2280,
+    "total": 2350,
     "by_source": {
-      "fallback": 2280
+      "fallback": 2350
     },
     "by_channel": {
       "Band.br": 20,
@@ -75,16 +75,17 @@
       "Cancaonova.br": 34,
       "DiscoveryChannel.br": 19,
       "ESPN.br": 18,
-      "ESPN2.br": 201,
-      "ESPN3.br": 208,
-      "ESPN4.br": 213,
-      "ESPN5.br": 197,
+      "ESPN2.br": 215,
+      "ESPN3.br": 222,
+      "ESPN4.br": 224,
+      "ESPN5.br": 210,
       "GETV.br": 7,
       "GloboNews.br": 19,
       "GloboSP.br": 15,
       "InvestigacaoDiscovery.br": 31,
       "JovemPanNews.br": 15,
       "MeioNorte.br": 17,
+      "MeioNorteHD.br": 17,
       "Multishow.br": 47,
       "Playboy.br": 40,
       "PlayboyHD.br": 40,
@@ -93,7 +94,7 @@
       "Premiere4.br": 3,
       "Premiere6.br": 5,
       "Premiere7.br": 3,
-      "PremiereClubes.br": 290,
+      "PremiereClubes.br": 291,
       "RecordTV.br": 18,
       "RedeGloboTeresina.br": 15,
       "RedeTV.br": 23,
@@ -122,9 +123,9 @@
     }
   },
   "attempts": {
-    "total": 208,
-    "successful": 104,
-    "failed": 104
+    "total": 204,
+    "successful": 106,
+    "failed": 98
   },
   "files": {
     "epg": "output/epg.xml",
@@ -1790,32 +1791,10 @@
       "date": "2026-12-27",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 17,
       "url": "https://mi.tv/br/canais/meio-norte-hd",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "MeioNorteHD.br",
-      "channel_name": "MEIO NORTE HD",
-      "date": "2026-12-27",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/meio-norte-hd: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "MeioNorteHD.br",
-      "channel_name": "MEIO NORTE HD",
-      "date": "2026-12-27",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/meio-norte-hd: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "MeioNorteHD.br",
@@ -1823,32 +1802,10 @@
       "date": "2026-12-28",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 17,
       "url": "https://mi.tv/br/canais/meio-norte-hd",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "MeioNorteHD.br",
-      "channel_name": "MEIO NORTE HD",
-      "date": "2026-12-28",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/meio-norte-hd: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "MeioNorteHD.br",
-      "channel_name": "MEIO NORTE HD",
-      "date": "2026-12-28",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/meio-norte-hd: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Playboy.br",
@@ -1967,7 +1924,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 201,
+      "programs": 215,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2000,7 +1957,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 201,
+      "programs": 215,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2033,7 +1990,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 208,
+      "programs": 222,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2066,7 +2023,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 208,
+      "programs": 222,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2099,7 +2056,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 213,
+      "programs": 224,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2132,7 +2089,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 213,
+      "programs": 224,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2165,7 +2122,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 197,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2198,7 +2155,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 197,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2231,7 +2188,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 290,
+      "programs": 291,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2264,7 +2221,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 290,
+      "programs": 291,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
