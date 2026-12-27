@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:38:25.252686-03:00",
+  "generated_at": "2026-12-27T17:00:47.430974-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -59,18 +59,17 @@
   ],
   "channels": {
     "configured": 64,
-    "with_programs": 53
+    "with_programs": 52
   },
   "programs": {
-    "total": 2326,
+    "total": 2306,
     "by_source": {
-      "fallback": 2326
+      "fallback": 2306
     },
     "by_channel": {
       "Band.br": 20,
       "BandPiaui.br": 23,
       "BandSports.br": 19,
-      "CNNBrasil.br": 20,
       "CanalUOL.br": 28,
       "Cancaonova.br": 34,
       "DiscoveryChannel.br": 19,
@@ -123,9 +122,9 @@
     }
   },
   "attempts": {
-    "total": 204,
-    "successful": 106,
-    "failed": 98
+    "total": 208,
+    "successful": 104,
+    "failed": 104
   },
   "files": {
     "epg": "output/epg.xml",
@@ -1483,10 +1482,32 @@
       "date": "2026-12-27",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 20,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/cnn",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "CNNBrasil.br",
+      "channel_name": "CNN BRASIL",
+      "date": "2026-12-27",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/cnn: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+    },
+    {
+      "channel_id": "CNNBrasil.br",
+      "channel_name": "CNN BRASIL",
+      "date": "2026-12-27",
+      "source": "meuguia",
+      "priority": 4,
+      "success": false,
+      "programs": 0,
+      "url": "https://meuguia.tv",
+      "error": "https://meuguia.tv/programacao/canal/cnn: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
     },
     {
       "channel_id": "CNNBrasil.br",
@@ -1494,10 +1515,32 @@
       "date": "2026-12-28",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 20,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/cnn",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "CNNBrasil.br",
+      "channel_name": "CNN BRASIL",
+      "date": "2026-12-28",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/cnn: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+    },
+    {
+      "channel_id": "CNNBrasil.br",
+      "channel_name": "CNN BRASIL",
+      "date": "2026-12-28",
+      "source": "meuguia",
+      "priority": 4,
+      "success": false,
+      "programs": 0,
+      "url": "https://meuguia.tv",
+      "error": "https://meuguia.tv/programacao/canal/cnn: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
     },
     {
       "channel_id": "GloboNews.br",
