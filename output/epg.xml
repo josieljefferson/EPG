@@ -367,6 +367,9 @@
   <programme channel="TVJustica.br" start="20261227000000 -0300" stop="20261227040000 -0300">
     <title lang="pt-BR">Programação TV Justiça Variedades/Diversos --&gt; --&gt;</title>
   </programme>
+  <programme channel="TVJustica.br" start="20261227000000 -0300" stop="20261227040000 -0300">
+    <title lang="pt-BR">Programação TV Justiça Variedades/Diversos Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
+  </programme>
   <programme channel="TVSenado.br" start="20261227000000 -0300" stop="20261227040000 -0300">
     <title lang="pt-BR">Programação TV Senado Variedades/Diversos --&gt; --&gt;</title>
   </programme>
@@ -433,8 +436,8 @@
   <programme channel="PremiereClubes.br" start="20261227003000 -0300" stop="20261227010000 -0300">
     <title lang="pt-BR">VT - Vitória x Corinthians Esporte/Futebol --&gt; --&gt;</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227003000 -0300" stop="20261227010000 -0300">
-    <title lang="pt-BR">Baú do Esporte A carreira do tricampeão mundial de Fórmula 1 e um dos maiores ídolos do esporte brasileiro, Ayrton Senna. Dos tempos de kart e Fórmul</title>
+  <programme channel="PremiereClubes.br" start="20261227003000 -0300" stop="20261227010000 -0300">
+    <title lang="pt-BR">VT - Vitória x Corinthians Esporte/Futebol Publicidade: Descobrir mais Aluguel filmes Compra filmes Programação SBT (adsbygoogle = window.adsbygoogle</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227003000 -0300" stop="20261227013000 -0300">
     <title lang="pt-BR">Sportscenter Jornalismo/Esportivo --&gt; --&gt;</title>
@@ -509,7 +512,7 @@
     <title lang="pt-BR">SBT Notícias News Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia. googletag.cmd.push(function() {</title>
   </programme>
   <programme channel="SBTPiaui.br" start="20261227004500 -0300" stop="20261227014500 -0300">
-    <title lang="pt-BR">SBT Notícias News Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia. Sobre mi.tv A mi.tv é um guia d</title>
+    <title lang="pt-BR">SBT Notícias News Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia. googletag.cmd.push(function() {</title>
   </programme>
   <programme channel="TVCidadeVerde.br" start="20261227004500 -0300" stop="20261227014500 -0300">
     <title lang="pt-BR">SBT Notícias News Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia. googletag.cmd.push(function() {</title>
@@ -576,9 +579,6 @@
   </programme>
   <programme channel="Cancaonova.br" start="20261227010000 -0300" stop="20261227023000 -0300">
     <title lang="pt-BR">Além da Notícia News Acompanhe noticiário cuja linha editorial é voltada para a prestação de serviço à população por meio da informação. Saúde, educa</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227010000 -0300" stop="20261227023000 -0300">
-    <title lang="pt-BR">Zico, o Samurai de Quintino Documentary / 2025 Um documentário íntimo sobre Zico revela o ídolo do Flamengo e da seleção brasileira por arquivos inéd</title>
   </programme>
   <programme channel="TVCultura.br" start="20261227010000 -0300" stop="20261227023000 -0300">
     <title lang="pt-BR">Tucca Music A Tucca traz alguns dos maiores artistas do circuito internacional de música clássica e jazz para oferecer um tratamento multidisciplinar</title>
@@ -671,7 +671,7 @@
     <title lang="pt-BR">NBA Action Esporte/Basquete --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227013000 -0300" stop="20261227020000 -0300">
-    <title lang="pt-BR">Visão ESPN: Os Bastidores de Montevidéu Documentário/Esportivo --&gt; --&gt;</title>
+    <title lang="pt-BR">Visão ESPN: Os Bastidores de Montevidéu Documentário/Esportivo Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227013000 -0300" stop="20261227020000 -0300">
     <title lang="pt-BR">VT - Chapecoense x Remo Esporte/Futebol --&gt; --&gt;</title>
@@ -713,7 +713,7 @@
     <title lang="pt-BR">10 Asiáticas Amadoras Adults only / 2018 Confira dez grandes vídeos caseiros de sexo com mulheres pequenas e sensuais, que viram verdadeiras panteras</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227013000 -0300" stop="20261227033000 -0300">
-    <title lang="pt-BR">VT - Manchester United x Sunderland Esporte/Futebol Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
+    <title lang="pt-BR">VT - Manchester United x Sunderland Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227013000 -0300" stop="20261227033000 -0300">
     <title lang="pt-BR">VT - Benfica x Sporting Esporte/Futebol --&gt; --&gt;</title>
@@ -829,6 +829,9 @@
   <programme channel="BandPiaui.br" start="20261227020000 -0300" stop="20261227030000 -0300">
     <title lang="pt-BR">+ Info Newsmagazine Reportagens especiais sobre assuntos variados do Brasil e do mundo.</title>
   </programme>
+  <programme channel="CNNBrasil.br" start="20261227020000 -0300" stop="20261227030000 -0300">
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</title>
+  </programme>
   <programme channel="ESPN.br" start="20261227020000 -0300" stop="20261227030000 -0300">
     <title lang="pt-BR">SportsCenter Os principais fatos do mundo esportivo, com as imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião</title>
   </programme>
@@ -937,9 +940,6 @@
   <programme channel="PremiereClubes.br" start="20261227023000 -0300" stop="20261227030000 -0300">
     <title lang="pt-BR">VT - Vitória x Mirassol Esporte/Futebol --&gt; --&gt;</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227023000 -0300" stop="20261227030000 -0300">
-    <title lang="pt-BR">Cruzeiro x Internacional Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro. 03</title>
-  </programme>
   <programme channel="TVBrasil.br" start="20261227023000 -0300" stop="20261227030000 -0300">
     <title lang="pt-BR">Recordar É TV Temporada 5 Episódio 8 Veja as relíquias da memória televisiva guardada em acervo. Shows, programas de auditório, grandes entrevistas,</title>
   </programme>
@@ -1019,7 +1019,7 @@
     <title lang="pt-BR">Inside the NBA - Ao Vivo Jornalismo/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227023500 -0300" stop="20261227040400 -0300">
-    <title lang="pt-BR">Senadoc: Por Onde Anda Makunaíma? Documentário/Diversos --&gt; --&gt;</title>
+    <title lang="pt-BR">Senadoc: Por Onde Anda Makunaíma? Documentário/Diversos Publicidade: Descobrir mais Guia programação TV Assinatura streaming TV Canais em Direto (ads</title>
   </programme>
   <programme channel="Playboy.br" start="20261227023500 -0300" stop="20261227040500 -0300">
     <title lang="pt-BR">Elas Estão Descontroladas Adults only / 2014 Estas são as gravações reais com as cenas mais proibidas do mundo amador. Garotas incríveis fazem sexo s</title>
@@ -1070,9 +1070,6 @@
     <title lang="pt-BR">VT - Palmeiras x Athletico-PR Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227030000 -0300" stop="20261227033000 -0300">
-    <title lang="pt-BR">VT - Palmeiras x Athletico-PR Esporte/Futebol Publicidade: Descobrir mais Ver em Streaming Canais TV Notícias entretenimento TV Publicidade em TV Pro</title>
-  </programme>
-  <programme channel="PremiereClubes.br" start="20261227030000 -0300" stop="20261227033000 -0300">
     <title lang="pt-BR">VT - Remo x Bahia Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227030000 -0300" stop="20261227033000 -0300">
@@ -1084,6 +1081,9 @@
   <programme channel="TVSenado.br" start="20261227030000 -0300" stop="20261227033000 -0300">
     <title lang="pt-BR">TV Senado Live Variedades/Entrevista --&gt; --&gt;</title>
   </programme>
+  <programme channel="CNNBrasil.br" start="20261227030000 -0300" stop="20261227040000 -0300">
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</title>
+  </programme>
   <programme channel="ESPN2.br" start="20261227030000 -0300" stop="20261227040000 -0300">
     <title lang="pt-BR">ESPN League Esporte/Diversos --&gt; --&gt;</title>
   </programme>
@@ -1094,16 +1094,16 @@
     <title lang="pt-BR">Sportscenter Americano com Scott Van Pelt Jornalismo/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227030000 -0300" stop="20261227040000 -0300">
+    <title lang="pt-BR">Sportscenter Americano com Scott Van Pelt Jornalismo/Esportivo Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
+  </programme>
+  <programme channel="ESPN3.br" start="20261227030000 -0300" stop="20261227040000 -0300">
     <title lang="pt-BR">Sportscenter Jornalismo/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227030000 -0300" stop="20261227040000 -0300">
     <title lang="pt-BR">VT - NFL: Philadelphia Eagles x San Francisco 49ers Esporte/Futebol Americano --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227030000 -0300" stop="20261227040000 -0300">
-    <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo --&gt; --&gt;</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227030000 -0300" stop="20261227040000 -0300">
-    <title lang="pt-BR">Final: Grêmio x Palmeiras Copa do Brasil Equipes de todo o território brasileiro se enfrentam no tradicional mata-mata de futebol masculino de olho n</title>
+    <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="TVBrasil.br" start="20261227030000 -0300" stop="20261227040000 -0300">
     <title lang="pt-BR">Um Ano Selvagem na Terra Temporada 1 Episódio 6 - Novembro e Dezembro - Giro Completo No fim do ano, milhões de borboletas-monarcas retornam ao lar a</title>
@@ -1250,6 +1250,9 @@
     <title lang="pt-BR">Sportscenter Americano - Ao Vivo Jornalismo/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227033000 -0300" stop="20261227043000 -0300">
+    <title lang="pt-BR">Sportscenter Americano - Ao Vivo Jornalismo/Esportivo Publicidade: Descobrir mais ESPN 3 Notícias Premier League Esporte Treinos Desporto Esportivo V</title>
+  </programme>
+  <programme channel="ESPN3.br" start="20261227033000 -0300" stop="20261227043000 -0300">
     <title lang="pt-BR">Sportscenter Americano Jornalismo/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227033000 -0300" stop="20261227043000 -0300">
@@ -1312,9 +1315,6 @@
   <programme channel="RecordTV.br" start="20261227040000 -0300" stop="20261227043000 -0300">
     <title lang="pt-BR">Corrente dos 70 Religious Reuniões inteiramente dedicadas à saúde, falando sobre doenças causadas e alimentadas por um espírito, o Espírito de Enferm</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227040000 -0300" stop="20261227043000 -0300">
-    <title lang="pt-BR">Giro da Rodada Destaques das principais competições de futebol masculino e feminino pelo Brasil.</title>
-  </programme>
   <programme channel="TVSenado.br" start="20261227040000 -0300" stop="20261227043000 -0300">
     <title lang="pt-BR">Assunto de Estado Séries/Documentário --&gt; --&gt;</title>
   </programme>
@@ -1332,6 +1332,9 @@
   </programme>
   <programme channel="sexprive-brasileirinhas.br" start="20261227040000 -0300" stop="20261227043000 -0300">
     <title lang="pt-BR">Porn Stars Adults only Acompanhe filmes para lá de salientes com as maiores estrelas da pornografia.</title>
+  </programme>
+  <programme channel="CNNBrasil.br" start="20261227040000 -0300" stop="20261227050000 -0300">
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227040000 -0300" stop="20261227050000 -0300">
     <title lang="pt-BR">Sportscenter Jornalismo/Esportivo --&gt; --&gt;</title>
@@ -1416,9 +1419,6 @@
   </programme>
   <programme channel="TVJustica.br" start="20261227040000 -0300" stop="20261227080000 -0300">
     <title lang="pt-BR">Programação TV Justiça Variedades/Diversos --&gt; --&gt;</title>
-  </programme>
-  <programme channel="TVJustica.br" start="20261227040000 -0300" stop="20261227080000 -0300">
-    <title lang="pt-BR">Programação TV Justiça Variedades/Diversos Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227040000 -0300" stop="20261227080000 -0300">
     <title lang="pt-BR">Programação TV Senado Variedades/Diversos --&gt; --&gt;</title>
@@ -1531,9 +1531,6 @@
   <programme channel="SextremeBrazil.br" start="20261227043000 -0300" stop="20261227053000 -0300">
     <title lang="pt-BR">Cheating With The Masseuse: By Massage You Meant Sex, Right? Adults only / 2025 Seja um marido sendo massageado por uma mulher bonita ou um massagist</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227043000 -0300" stop="20261227053000 -0300">
-    <title lang="pt-BR">Supercopa de Futebol Sub-17, Final: Corinthians x Athletico-PR Futebol Todas as emoções das partidas do esporte mais popular do planeta.</title>
-  </programme>
   <programme channel="sexprive-brasileirinhas.br" start="20261227043000 -0300" stop="20261227053000 -0300">
     <title lang="pt-BR">Caminho das Chavas Adults only / 2017 Mil e uma noites de prazer com as mais lindas. googletag.cmd.push(function() { googletag.display('div-gpt-ad-15</title>
   </programme>
@@ -1630,6 +1627,9 @@
   <programme channel="BandSports.br" start="20261227050000 -0300" stop="20261227060000 -0300">
     <title lang="pt-BR">BWF BWF Todas as emoções dos eventos de luta livre promovidos pela Brazilian Wrestling Federation. googletag.cmd.push(function() { googletag.display(</title>
   </programme>
+  <programme channel="CNNBrasil.br" start="20261227050000 -0300" stop="20261227060000 -0300">
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN. googletag.c</title>
+  </programme>
   <programme channel="CanalUOL.br" start="20261227050000 -0300" stop="20261227060000 -0300">
     <title lang="pt-BR">UOL Líderes Interview O podcast traz entrevistas com presidentes, CEOs e fundadores de grandes empresas. googletag.cmd.push(function() { googletag.di</title>
   </programme>
@@ -1655,7 +1655,7 @@
     <title lang="pt-BR">Bola da Vez: Felipe Drugovich Jornalismo/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227050000 -0300" stop="20261227060000 -0300">
-    <title lang="pt-BR">ESPN League Esporte/Diversos --&gt; --&gt;</title>
+    <title lang="pt-BR">ESPN League Esporte/Diversos Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227050000 -0300" stop="20261227060000 -0300">
     <title lang="pt-BR">VT - NFL: New York Giants x Detroit Lions Esporte/Futebol Americano --&gt; --&gt;</title>
@@ -1685,7 +1685,7 @@
     <title lang="pt-BR">Everton x Sunderland Campeonato Inglês Todas as emoções da Premier League, a divisão de elite do futebol masculino de clubes na Inglaterra. Disputada</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227050000 -0300" stop="20261227070000 -0300">
-    <title lang="pt-BR">VT - NBB: Corinthians x União Corinthians Esporte/Basquete --&gt; --&gt;</title>
+    <title lang="pt-BR">VT - NBB: Corinthians x União Corinthians Esporte/Basquete Publicidade: Descobrir mais Sportscenter Americano TV aberta Portugal Canais em Direto (ad</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227050000 -0300" stop="20261227070000 -0300">
     <title lang="pt-BR">VT - Bangu x União São João Esporte/Futebol --&gt; --&gt;</title>
@@ -1766,7 +1766,7 @@
     <title lang="pt-BR">Clássicos ESPN Esporte/Diversos --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227053000 -0300" stop="20261227060000 -0300">
-    <title lang="pt-BR">F1: The Inside Line Esporte/Automobilismo --&gt; --&gt;</title>
+    <title lang="pt-BR">F1: The Inside Line Esporte/Automobilismo Publicidade: Descobrir mais Produtos New England Patriots Esporte Treinos Desporto (adsbygoogle = window.ad</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227053000 -0300" stop="20261227060000 -0300">
     <title lang="pt-BR">Especial Indycar: O Futuro Começa Agora: A Batalha Pela Vice-liderança Documentário/Esportivo --&gt; --&gt;</title>
@@ -1830,12 +1830,6 @@
   </programme>
   <programme channel="PremiereClubes.br" start="20261227053000 -0300" stop="20261227063000 -0300">
     <title lang="pt-BR">VT - Santos x Vasco Esporte/Futebol --&gt; --&gt;</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227053000 -0300" stop="20261227063000 -0300">
-    <title lang="pt-BR">Paris Saint-Germain x Mamelodi Sundowns Copa Intercontinental da FIFA Torneio anual que reúne as seis equipes campeãs continentais de futebol masculi</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227053000 -0300" stop="20261227063000 -0300">
-    <title lang="pt-BR">Supercopa de Futebol Sub-20, Final: Vasco x Atlético-MG Futebol Todas as emoções das partidas do esporte mais popular do planeta. googletag.cmd.push(</title>
   </programme>
   <programme channel="TVBrasil.br" start="20261227053000 -0300" stop="20261227063000 -0300">
     <title lang="pt-BR">Brasil Sobre Duas Rodas Documentary Conheça o Parque Nacional da Tijuca, que protege a maior floresta urbana do mundo, a Floresta da Tijuca. Acompanh</title>
@@ -1929,6 +1923,9 @@
   </programme>
   <programme channel="Band.br" start="20261227060000 -0300" stop="20261227064500 -0300">
     <title lang="pt-BR">Igreja Pentecostal Cristo para as Nações Religious Acompanhe os eventos, cultos da igreja que está vinculada ao desafio jovem Cristo para as nações.</title>
+  </programme>
+  <programme channel="CNNBrasil.br" start="20261227060000 -0300" stop="20261227070000 -0300">
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</title>
   </programme>
   <programme channel="CanalUOL.br" start="20261227060000 -0300" stop="20261227070000 -0300">
     <title lang="pt-BR">Vamos de Vinho Cooking Especialistas desvendam a história, a cultura e o sabor de vinhos do mundo todo. Combinando conhecimento especializado e uma a</title>
@@ -2161,14 +2158,11 @@
   <programme channel="PremiereClubes.br" start="20261227063000 -0300" stop="20261227073000 -0300">
     <title lang="pt-BR">VT - Santos x São Paulo Esporte/Futebol --&gt; --&gt;</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227063000 -0300" stop="20261227073000 -0300">
-    <title lang="pt-BR">Final: Grêmio x Palmeiras Copa do Brasil Equipes de todo o território brasileiro se enfrentam no tradicional mata-mata de futebol masculino de olho n</title>
-  </programme>
   <programme channel="ESPN3.br" start="20261227063000 -0300" stop="20261227083000 -0300">
     <title lang="pt-BR">VT - Tênis: United Cup: EUA x Croácia Esporte/Tênis --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227063000 -0300" stop="20261227083000 -0300">
-    <title lang="pt-BR">VT - NBB: Corinthians x União Corinthians Esporte/Basquete --&gt; --&gt;</title>
+    <title lang="pt-BR">VT - NBB: Corinthians x União Corinthians Esporte/Basquete Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227063000 -0300" stop="20261227090000 -0300">
     <title lang="pt-BR">VT - NFL Esporte/Futebol Americano --&gt; --&gt;</title>
@@ -2282,7 +2276,13 @@
     <title lang="pt-BR">Bola da Vez: Sylvinho Jornalismo/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227070000 -0300" stop="20261227080000 -0300">
+    <title lang="pt-BR">Bola da Vez: Sylvinho Jornalismo/Esportivo Publicidade: Descobrir mais Jogos Premier League Esporte Treinos Desporto (adsbygoogle = window.adsbygoogl</title>
+  </programme>
+  <programme channel="ESPN4.br" start="20261227070000 -0300" stop="20261227080000 -0300">
     <title lang="pt-BR">Resenha: Alan Ruschel Jornalismo/Esportivo --&gt; --&gt;</title>
+  </programme>
+  <programme channel="ESPN4.br" start="20261227070000 -0300" stop="20261227080000 -0300">
+    <title lang="pt-BR">Resenha: Alan Ruschel Jornalismo/Esportivo Publicidade: Descobrir mais Esportivo Futebol Bolas de Futebol TV aberta Portugal Merchandising Manchester</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227070000 -0300" stop="20261227080000 -0300">
     <title lang="pt-BR">Resenha: Fernandinho Jornalismo/Esportivo --&gt; --&gt;</title>
@@ -2319,6 +2319,9 @@
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261227070000 -0300" stop="20261227080000 -0300">
     <title lang="pt-BR">- JORNAL BOM DIA ASSEMBLEIA - AO VIVO</title>
+  </programme>
+  <programme channel="CNNBrasil.br" start="20261227070000 -0300" stop="20261227090000 -0300">
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227070000 -0300" stop="20261227090000 -0300">
     <title lang="pt-BR">VT - Al-Nassr x Al-Wasl Esporte/Futebol --&gt; --&gt;</title>
@@ -2427,9 +2430,6 @@
   </programme>
   <programme channel="RedeGloboTeresina.br" start="20261227073000 -0300" stop="20261227080000 -0300">
     <title lang="pt-BR">Clube Rural News O agronegócio apresenta números que impressionam no Piauí e exige um canal de comunicação direcionado ao setor. Pequenos e grandes e</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227073000 -0300" stop="20261227080000 -0300">
-    <title lang="pt-BR">Bahia x Flamengo Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</title>
   </programme>
   <programme channel="TVAlvoradaDoSul.br" start="20261227073000 -0300" stop="20261227080000 -0300">
     <title lang="pt-BR">Clube Rural News O agronegócio apresenta números que impressionam no Piauí e exige um canal de comunicação direcionado ao setor. Pequenos e grandes e</title>
@@ -2543,6 +2543,9 @@
     <title lang="pt-BR">VT - Bragantino x Palmeiras Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227080000 -0300" stop="20261227083000 -0300">
+    <title lang="pt-BR">VT - Bragantino x Palmeiras Esporte/Futebol Publicidade: Descobrir mais TV por assinatura Aplicativo guia TV Notícias Desporto Ver em Streaming Canai</title>
+  </programme>
+  <programme channel="PremiereClubes.br" start="20261227080000 -0300" stop="20261227083000 -0300">
     <title lang="pt-BR">VT - Grêmio x Vasco Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227080000 -0300" stop="20261227083000 -0300">
@@ -2553,9 +2556,6 @@
   </programme>
   <programme channel="RedeTV.br" start="20261227080000 -0300" stop="20261227083000 -0300">
     <title lang="pt-BR">Ultrafarma Consumer Confira a venda de remédios pela televisão promovida pela Ultrafarma.</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227080000 -0300" stop="20261227083000 -0300">
-    <title lang="pt-BR">Corinthians x Vitória Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227080000 -0300" stop="20261227083000 -0300">
     <title lang="pt-BR">Cidadania Variedades/Entrevista --&gt; --&gt;</title>
@@ -2594,10 +2594,10 @@
     <title lang="pt-BR">Tênis: United Cup: Quartas-de-Final - Ao Vivo Esporte/Tênis --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227080000 -0300" stop="20261227090000 -0300">
-    <title lang="pt-BR">VT - NFL: New York Giants x Detroit Lions Esporte/Futebol Americano --&gt; --&gt;</title>
+    <title lang="pt-BR">VT - NFL: New York Giants x Detroit Lions Esporte/Futebol Americano Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227080000 -0300" stop="20261227090000 -0300">
-    <title lang="pt-BR">VT - NFL: San Francisco 49ers x Kansas City Chiefs Esporte/Futebol Americano Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
+    <title lang="pt-BR">VT - NFL: San Francisco 49ers x Kansas City Chiefs Esporte/Futebol Americano --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227080000 -0300" stop="20261227090000 -0300">
     <title lang="pt-BR">ESPN Originals Documentário/Esportivo --&gt; --&gt;</title>
@@ -2692,6 +2692,9 @@
   <programme channel="TVJustica.br" start="20261227080000 -0300" stop="20261227120000 -0300">
     <title lang="pt-BR">Programação TV Justiça Variedades/Diversos --&gt; --&gt;</title>
   </programme>
+  <programme channel="TVJustica.br" start="20261227080000 -0300" stop="20261227120000 -0300">
+    <title lang="pt-BR">Programação TV Justiça Variedades/Diversos Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
+  </programme>
   <programme channel="TVSenado.br" start="20261227080000 -0300" stop="20261227120000 -0300">
     <title lang="pt-BR">Programação TV Senado Variedades/Diversos --&gt; --&gt;</title>
   </programme>
@@ -2760,9 +2763,6 @@
   </programme>
   <programme channel="SBTPiaui.br" start="20261227083000 -0300" stop="20261227090000 -0300">
     <title lang="pt-BR">Webmotors Auto Tudo sobre carros, desde anúncios de vendas automotivas até informações sobre lançamentos.</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227083000 -0300" stop="20261227090000 -0300">
-    <title lang="pt-BR">Cruzeiro x Remo Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</title>
   </programme>
   <programme channel="TVCidadeVerde.br" start="20261227083000 -0300" stop="20261227090000 -0300">
     <title lang="pt-BR">Webmotors Auto Tudo sobre carros, desde anúncios de vendas automotivas até informações sobre lançamentos.</title>
@@ -2860,9 +2860,6 @@
   <programme channel="SBT.br" start="20261227090000 -0300" stop="20261227093000 -0300">
     <title lang="pt-BR">Box Aberto Programa dedicado a carros, motores e todo o estilo de vida automotivo.</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227090000 -0300" stop="20261227093000 -0300">
-    <title lang="pt-BR">Flamengo x Palmeiras Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</title>
-  </programme>
   <programme channel="TVSenado.br" start="20261227090000 -0300" stop="20261227093000 -0300">
     <title lang="pt-BR">Ecosenado Variedades/Meio Ambiente --&gt; --&gt;</title>
   </programme>
@@ -2871,6 +2868,9 @@
   </programme>
   <programme channel="TVSenado.br" start="20261227090000 -0300" stop="20261227095600 -0300">
     <title lang="pt-BR">Concertos em Geral Variedades/Espetáculo --&gt; --&gt;</title>
+  </programme>
+  <programme channel="CNNBrasil.br" start="20261227090000 -0300" stop="20261227100000 -0300">
+    <title lang="pt-BR">CNN This Morning Weekend News Acompanhe notícias de todo o mundo e debates descontraídos com Boris Sanchez e Amara Walker.</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227090000 -0300" stop="20261227100000 -0300">
     <title lang="pt-BR">Sportscenter Americano - Ao Vivo Jornalismo/Esportivo --&gt; --&gt;</title>
@@ -2909,7 +2909,7 @@
     <title lang="pt-BR">VT - Burnley x Sheffield United Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227090000 -0300" stop="20261227110000 -0300">
-    <title lang="pt-BR">VT - Fulham x Arsenal Esporte/Futebol Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
+    <title lang="pt-BR">VT - Fulham x Arsenal Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227090000 -0300" stop="20261227110000 -0300">
     <title lang="pt-BR">VT - NBA: Cleveland Cavaliers x Boston Celtics Esporte/Basquete --&gt; --&gt;</title>
@@ -3049,9 +3049,6 @@
   <programme channel="PremiereClubes.br" start="20261227093000 -0300" stop="20261227100000 -0300">
     <title lang="pt-BR">VT - Flamengo x Coritiba Esporte/Futebol --&gt; --&gt;</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227093000 -0300" stop="20261227100000 -0300">
-    <title lang="pt-BR">Fluminense x Cruzeiro Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</title>
-  </programme>
   <programme channel="TVSenado.br" start="20261227093000 -0300" stop="20261227100000 -0300">
     <title lang="pt-BR">Cidadania Variedades/Entrevista --&gt; --&gt;</title>
   </programme>
@@ -3143,16 +3140,10 @@
     <title lang="pt-BR">VT - Grêmio x Corinthians Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227100000 -0300" stop="20261227103000 -0300">
-    <title lang="pt-BR">VT - Grêmio x Corinthians Esporte/Futebol Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
-  </programme>
-  <programme channel="PremiereClubes.br" start="20261227100000 -0300" stop="20261227103000 -0300">
     <title lang="pt-BR">VT - Palmeiras x São Paulo Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227100000 -0300" stop="20261227103000 -0300">
     <title lang="pt-BR">VT - Santos x Remo Esporte/Futebol --&gt; --&gt;</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227100000 -0300" stop="20261227103000 -0300">
-    <title lang="pt-BR">Santos x Grêmio Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</title>
   </programme>
   <programme channel="TVCultura.br" start="20261227100000 -0300" stop="20261227103000 -0300">
     <title lang="pt-BR">Agrocultura Agriculture Uma viagem por todo o Brasil, conhecendo o universo do homem do campo por meio de suas tradições locais e trabalho nas áreas</title>
@@ -3168,6 +3159,9 @@
   </programme>
   <programme channel="ESPN2.br" start="20261227100000 -0300" stop="20261227105000 -0300">
     <title lang="pt-BR">Clássicos ESPN Esporte/Diversos --&gt; --&gt;</title>
+  </programme>
+  <programme channel="CNNBrasil.br" start="20261227100000 -0300" stop="20261227110000 -0300">
+    <title lang="pt-BR">Inside Politics With Manu Raju News Manu Raju tem uma conversa aprofundada sobre as histórias políticas mais importantes da semana, com um conjunto d</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227100000 -0300" stop="20261227110000 -0300">
     <title lang="pt-BR">Bola da Vez: Felipe Drugovich Jornalismo/Esportivo --&gt; --&gt;</title>
@@ -3343,9 +3337,6 @@
   <programme channel="RecordTV.br" start="20261227103000 -0300" stop="20261227110000 -0300">
     <title lang="pt-BR">Pica-Pau Children Um pássaro muito esperto enfrenta qualquer um que se coloque em seu caminho.</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227103000 -0300" stop="20261227110000 -0300">
-    <title lang="pt-BR">Cruzeiro x Internacional Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro. 11</title>
-  </programme>
   <programme channel="TVCultura.br" start="20261227103000 -0300" stop="20261227110000 -0300">
     <title lang="pt-BR">Negros em Foco Interview José Vicente, reitor da Universidade Zumbi dos Palmares, abre espaço para o diálogo, a busca de soluções para inclusão, a va</title>
   </programme>
@@ -3457,9 +3448,6 @@
   <programme channel="PremiereClubes.br" start="20261227110000 -0300" stop="20261227113000 -0300">
     <title lang="pt-BR">VT - Palmeiras x Grêmio Esporte/Futebol --&gt; --&gt;</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227110000 -0300" stop="20261227113000 -0300">
-    <title lang="pt-BR">Bragantino x Fluminense Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro. 11:</title>
-  </programme>
   <programme channel="TVSenado.br" start="20261227110000 -0300" stop="20261227113000 -0300">
     <title lang="pt-BR">Assunto de Estado Séries/Documentário --&gt; --&gt;</title>
   </programme>
@@ -3468,6 +3456,9 @@
   </programme>
   <programme channel="BandPiaui.br" start="20261227110000 -0300" stop="20261227120000 -0300">
     <title lang="pt-BR">Viva Sorte Consumer Concorra a uma casa própria e prêmios em dinheiro com o título de capitalização Viva Sorte.</title>
+  </programme>
+  <programme channel="CNNBrasil.br" start="20261227110000 -0300" stop="20261227120000 -0300">
+    <title lang="pt-BR">State of the Union With Jake Tapper and Dana Bash News Jake Tapper e Dana Bash reúnem grandes jornalistas, analistas e especialistas para lidar com q</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227110000 -0300" stop="20261227120000 -0300">
     <title lang="pt-BR">ESPN League Esporte/Diversos --&gt; --&gt;</title>
@@ -3584,13 +3575,13 @@
     <title lang="pt-BR">Esporte Espetacular Tudo o que rolou durante a semana nos esportes e os gols pelo mundo afora. Entrevistas, reportagens sobre ciência esportiva e per</title>
   </programme>
   <programme channel="SBT.br" start="20261227111500 -0300" stop="20261227184500 -0300">
-    <title lang="pt-BR">Domingo Legal Variety Programa de auditório com músicas, celebridades, notícias e reportagens, comandado pelo apresentador Celso Portiolli. 1 hora 55</title>
+    <title lang="pt-BR">Domingo Legal Variety Programa de auditório com músicas, celebridades, notícias e reportagens, comandado pelo apresentador Celso Portiolli.</title>
   </programme>
   <programme channel="SBTPiaui.br" start="20261227111500 -0300" stop="20261227184500 -0300">
-    <title lang="pt-BR">Domingo Legal Variety Programa de auditório com músicas, celebridades, notícias e reportagens, comandado pelo apresentador Celso Portiolli. 1 hora 44</title>
+    <title lang="pt-BR">Domingo Legal Variety Programa de auditório com músicas, celebridades, notícias e reportagens, comandado pelo apresentador Celso Portiolli.</title>
   </programme>
   <programme channel="TVCidadeVerde.br" start="20261227111500 -0300" stop="20261227184500 -0300">
-    <title lang="pt-BR">Domingo Legal Variety Programa de auditório com músicas, celebridades, notícias e reportagens, comandado pelo apresentador Celso Portiolli. 2 horas 5</title>
+    <title lang="pt-BR">Domingo Legal Variety Programa de auditório com músicas, celebridades, notícias e reportagens, comandado pelo apresentador Celso Portiolli.</title>
   </programme>
   <programme channel="SexyHot.br" start="20261227112000 -0300" stop="20261227113100 -0300">
     <title lang="pt-BR">Que Delícia Ser Sadomasoquista Adults only / 2021 Aló doma Dandy Del Sur, se vingando das pirraças da danada com amarrações de Shibari bem apertadas</title>
@@ -3630,9 +3621,6 @@
   </programme>
   <programme channel="PremiereClubes.br" start="20261227113000 -0300" stop="20261227120000 -0300">
     <title lang="pt-BR">VT - Vitória x Coritiba Esporte/Futebol --&gt; --&gt;</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227113000 -0300" stop="20261227120000 -0300">
-    <title lang="pt-BR">Santos x Botafogo Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227113000 -0300" stop="20261227120000 -0300">
     <title lang="pt-BR">Diálogos com TCU Variedades/Debate --&gt; --&gt;</title>
@@ -3680,7 +3668,7 @@
     <title lang="pt-BR">VT - Torino x Venezia Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227113000 -0300" stop="20261227133000 -0300">
-    <title lang="pt-BR">Comissão: CMCVM Variedades/Informativo Publicidade: Descobrir mais Canais TV cabo Notícias Políticas Seguir Debates TV aberta Portugal TV por assinat</title>
+    <title lang="pt-BR">Comissão: CMCVM Variedades/Informativo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227113000 -0300" stop="20261227140000 -0300">
     <title lang="pt-BR">VT - Palmeiras x Estudiantes Esporte/Futebol --&gt; --&gt;</title>
@@ -3757,9 +3745,6 @@
   <programme channel="PremiereClubes.br" start="20261227120000 -0300" stop="20261227123000 -0300">
     <title lang="pt-BR">VT - Vasco x Palmeiras Esporte/Futebol --&gt; --&gt;</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227120000 -0300" stop="20261227123000 -0300">
-    <title lang="pt-BR">Flamengo x Chapecoense Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro. 12:3</title>
-  </programme>
   <programme channel="TVSenado.br" start="20261227120000 -0300" stop="20261227123000 -0300">
     <title lang="pt-BR">Parlamento Brasil Jornalismo/Informativo --&gt; --&gt;</title>
   </programme>
@@ -3777,6 +3762,9 @@
   </programme>
   <programme channel="BandSports.br" start="20261227120000 -0300" stop="20261227130000 -0300">
     <title lang="pt-BR">Volta de Ilhabela, 90km Canoagem Acompanhe as emoções das competições de canoagem.</title>
+  </programme>
+  <programme channel="CNNBrasil.br" start="20261227120000 -0300" stop="20261227130000 -0300">
+    <title lang="pt-BR">Iran and the Bomb: A Fareed Zakaria Special Special Fareed Zakaria traça a trajetória de décadas do programa nuclear do Irã - examinando como a guerr</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227120000 -0300" stop="20261227130000 -0300">
     <title lang="pt-BR">Resenha: Serginho Escadinha, Bicampeão Olímpico de Vôlei Jornalismo/Esportivo --&gt; --&gt;</title>
@@ -3850,12 +3838,6 @@
   <programme channel="TVJustica.br" start="20261227120000 -0300" stop="20261227160000 -0300">
     <title lang="pt-BR">Programação TV Justiça Variedades/Diversos --&gt; --&gt;</title>
   </programme>
-  <programme channel="TVJustica.br" start="20261227120000 -0300" stop="20261227160000 -0300">
-    <title lang="pt-BR">Programação TV Justiça Variedades/Diversos Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
-  </programme>
-  <programme channel="TVJustica.br" start="20261227120000 -0300" stop="20261227160000 -0300">
-    <title lang="pt-BR">Programação TV Justiça Variedades/Diversos Publicidade: Descobrir mais Programação SBT Filmes Explorar Filmes (adsbygoogle = window.adsbygoogle || []</title>
-  </programme>
   <programme channel="TVSenado.br" start="20261227120000 -0300" stop="20261227160000 -0300">
     <title lang="pt-BR">Programação TV Senado Variedades/Diversos --&gt; --&gt;</title>
   </programme>
@@ -3916,9 +3898,6 @@
   <programme channel="PremiereClubes.br" start="20261227123000 -0300" stop="20261227130000 -0300">
     <title lang="pt-BR">VT - São Paulo x Chapecoense Esporte/Futebol --&gt; --&gt;</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227123000 -0300" stop="20261227130000 -0300">
-    <title lang="pt-BR">Palmeiras x Coritiba Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</title>
-  </programme>
   <programme channel="TVSenado.br" start="20261227123000 -0300" stop="20261227130000 -0300">
     <title lang="pt-BR">Ecosenado Variedades/Meio Ambiente --&gt; --&gt;</title>
   </programme>
@@ -3968,7 +3947,7 @@
     <title lang="pt-BR">VT - NHL: Colorado Avalanche x Utah Mammoth Esporte/Hóquei --&gt; --&gt;</title>
   </programme>
   <programme channel="GloboSP.br" start="20261227123000 -0300" stop="20261227152000 -0300">
-    <title lang="pt-BR">Temperatura Máxima Entertainment Filmes de diferentes gêneros, que marcaram época na cultura mundial.</title>
+    <title lang="pt-BR">Batman Action / 2022 / 8.0 Após dois anos espreitando as ruas como Batman, Bruce Wayne se encontra nas profundezas mais sombrias de Gotham City. Com</title>
   </programme>
   <programme channel="RedeGloboTeresina.br" start="20261227123000 -0300" stop="20261227152000 -0300">
     <title lang="pt-BR">Batman Action / 2022 / 8.0 Após dois anos espreitando as ruas como Batman, Bruce Wayne se encontra nas profundezas mais sombrias de Gotham City. Com</title>
@@ -4027,9 +4006,6 @@
   <programme channel="PremiereClubes.br" start="20261227130000 -0300" stop="20261227133000 -0300">
     <title lang="pt-BR">VT - São Paulo x Cruzeiro Esporte/Futebol --&gt; --&gt;</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227130000 -0300" stop="20261227133000 -0300">
-    <title lang="pt-BR">Bahia x Flamengo Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</title>
-  </programme>
   <programme channel="SporTV2.br" start="20261227130000 -0300" stop="20261227133000 -0300">
     <title lang="pt-BR">Hortência &amp; Paula Temporada 1 Episódio 1 - Rivais Hortência e Paula tornam-se ícones do basquete feminino e encantam o Brasil. A rivalidade atravessa</title>
   </programme>
@@ -4041,6 +4017,9 @@
   </programme>
   <programme channel="sexprive-brasileirinhas.br" start="20261227130000 -0300" stop="20261227133000 -0300">
     <title lang="pt-BR">Carona do Ted Adults only Se tudo pode acontecer entre quatro paredes, também pode sobre quatro rodas. Seguindo a onda das startups de mobilidade urb</title>
+  </programme>
+  <programme channel="CNNBrasil.br" start="20261227130000 -0300" stop="20261227140000 -0300">
+    <title lang="pt-BR">Inside Politics With Manu Raju News Manu Raju tem uma conversa aprofundada sobre as histórias políticas mais importantes da semana, com um conjunto d</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227130000 -0300" stop="20261227140000 -0300">
     <title lang="pt-BR">ESPN League Esporte/Diversos --&gt; --&gt;</title>
@@ -4118,7 +4097,7 @@
     <title lang="pt-BR">SexArt Temporada 1 Episódio 7 Mulheres fazem sexo em cenários românticos.</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227130200 -0300" stop="20261227133000 -0300">
-    <title lang="pt-BR">Cidadania Variedades/Entrevista Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
+    <title lang="pt-BR">Cidadania Variedades/Entrevista --&gt; --&gt;</title>
   </programme>
   <programme channel="Multishow.br" start="20261227130800 -0300" stop="20261227133900 -0300">
     <title lang="pt-BR">A Vila Temporada 3 Episódio 13 - Dia dos Namorados Eleonora e Seu Lupércio brigam no Dia dos Namorados e ele tenta fazer algo para agradá-la. Rique e</title>
@@ -4208,7 +4187,7 @@
     <title lang="pt-BR">Sportscenter Jornalismo/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227133000 -0300" stop="20261227143000 -0300">
-    <title lang="pt-BR">Futebol Americano Universitário: Louisville x Auburn - Ao Vivo Esporte/Futebol Americano Publicidade: (adsbygoogle = window.adsbygoogle || []).push({</title>
+    <title lang="pt-BR">Futebol Americano Universitário: Louisville x Auburn - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227133000 -0300" stop="20261227143000 -0300">
     <title lang="pt-BR">Fórmula E - Prévia da Temporada Esporte/Automobilismo --&gt; --&gt;</title>
@@ -4230,9 +4209,6 @@
   </programme>
   <programme channel="ESPN5.br" start="20261227133000 -0300" stop="20261227153000 -0300">
     <title lang="pt-BR">VT - Maritimo x Braga Esporte/Futebol --&gt; --&gt;</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227133000 -0300" stop="20261227153000 -0300">
-    <title lang="pt-BR">SporTV News As últimas notícias esportivas do Brasil e do mundo.</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227133000 -0300" stop="20261227160000 -0300">
     <title lang="pt-BR">VT - NFL: Cleveland Browns x Baltimore Ravens Esporte/Futebol Americano --&gt; --&gt;</title>
@@ -4342,6 +4318,9 @@
   <programme channel="ESPN3.br" start="20261227140000 -0300" stop="20261227155500 -0300">
     <title lang="pt-BR">VT - NBB: Minas x Caxias Esporte/Basquete --&gt; --&gt;</title>
   </programme>
+  <programme channel="CNNBrasil.br" start="20261227140000 -0300" stop="20261227160000 -0300">
+    <title lang="pt-BR">World Sport Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os reda</title>
+  </programme>
   <programme channel="ESPN4.br" start="20261227140000 -0300" stop="20261227160000 -0300">
     <title lang="pt-BR">VT - Arsenal x Ipswich Esporte/Futebol --&gt; --&gt;</title>
   </programme>
@@ -4385,16 +4364,16 @@
     <title lang="pt-BR">Sessão Plenária Variedades/Política --&gt; --&gt;</title>
   </programme>
   <programme channel="Premiere2.br" start="20261227140000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Premiere 2 Acompanhe a programação pay-per-view. 5 horas 17 min restantes</title>
+    <title lang="pt-BR">Premiere 2 Acompanhe a programação pay-per-view. 33 min restantes</title>
   </programme>
   <programme channel="Premiere3.br" start="20261227140000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Premiere 3 Acompanhe a programação pay-per-view. 5 horas 16 min restantes</title>
+    <title lang="pt-BR">Premiere 3 Acompanhe a programação pay-per-view. 33 min restantes</title>
   </programme>
   <programme channel="Premiere4.br" start="20261227140000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Premiere 4 Acompanhe a programação pay-per-view. 5 horas 16 min restantes</title>
+    <title lang="pt-BR">Premiere 4 Acompanhe a programação pay-per-view. 33 min restantes</title>
   </programme>
   <programme channel="Premiere7.br" start="20261227140000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Premiere 7 Acompanhe a programação pay-per-view. 5 horas 15 min restantes</title>
+    <title lang="pt-BR">Premiere 7 Acompanhe a programação pay-per-view. 31 min restantes</title>
   </programme>
   <programme channel="Space.br" start="20261227140600 -0300" stop="20261227161900 -0300">
     <title lang="pt-BR">O Demolidor Science fiction / 1993 O policial John Spartan e o violento bandido Simon Phoenix são condenados a um encarceramento congelado conhecido</title>
@@ -4493,7 +4472,7 @@
     <title lang="pt-BR">Sexo em Público É Melhor Adults only / 2025 O cara usa seu carisma para convencer jovens atraentes a ter relações íntimas em público e deixá-lo filma</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227143000 -0300" stop="20261227162000 -0300">
-    <title lang="pt-BR">VT - NBB: Pinheiros x Franca Esporte/Basquete --&gt; --&gt;</title>
+    <title lang="pt-BR">VT - NBB: Pinheiros x Franca Esporte/Basquete Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227143000 -0300" stop="20261227163000 -0300">
     <title lang="pt-BR">VT - Sobradinho x Anapolina Esporte/Futebol --&gt; --&gt;</title>
@@ -4511,13 +4490,10 @@
     <title lang="pt-BR">VT - NBA: Chicago Bulls x Indiana Pacers Esporte/Basquete --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227143000 -0300" stop="20261227170000 -0300">
-    <title lang="pt-BR">VT - NBA: Detroit Pistons x Chicago Bulls Esporte/Basquete NO AR --&gt; --&gt;</title>
-  </programme>
-  <programme channel="ESPN3.br" start="20261227143000 -0300" stop="20261227170000 -0300">
     <title lang="pt-BR">VT - NBA: Philadelphia 76ers x Phoenix Suns Esporte/Basquete --&gt; --&gt;</title>
   </programme>
   <programme channel="SporTV2.br" start="20261227143000 -0300" stop="20261227180000 -0300">
-    <title lang="pt-BR">Pittsburgh Steelers x Carolina Panthers NFL Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA. 1 hora 14</title>
+    <title lang="pt-BR">Pittsburgh Steelers x Carolina Panthers NFL Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA.</title>
   </programme>
   <programme channel="Playboy.br" start="20261227143900 -0300" stop="20261227150200 -0300">
     <title lang="pt-BR">Tramas Ardientes Temporada 1 Episódio 11 Duas mulheres extremamente sensuais decidem se enfrentar em uma libidinosa partida de boliche. E essas belda</title>
@@ -4566,6 +4542,9 @@
   </programme>
   <programme channel="PremiereClubes.br" start="20261227150000 -0300" stop="20261227153000 -0300">
     <title lang="pt-BR">VT - Botafogo x Santos Esporte/Futebol --&gt; --&gt;</title>
+  </programme>
+  <programme channel="PremiereClubes.br" start="20261227150000 -0300" stop="20261227153000 -0300">
+    <title lang="pt-BR">VT - Botafogo x Santos Esporte/Futebol Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227150000 -0300" stop="20261227153000 -0300">
     <title lang="pt-BR">VT - Flamengo x Santos Esporte/Futebol --&gt; --&gt;</title>
@@ -4658,13 +4637,10 @@
     <title lang="pt-BR">VT - NBA: Los Angeles Lakers x Chicago Bulls Esporte/Basquete --&gt; --&gt;</title>
   </programme>
   <programme channel="GloboNews.br" start="20261227150000 -0300" stop="20261227173000 -0300">
-    <title lang="pt-BR">Jornal GloboNews - Edição das 15 Horas News Acompanhe os principais fatos que acontecem no Brasil e no mundo. 37 min restantes</title>
+    <title lang="pt-BR">Jornal GloboNews - Edição das 15 Horas News Acompanhe os principais fatos que acontecem no Brasil e no mundo.</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227150000 -0300" stop="20261227180000 -0300">
     <title lang="pt-BR">NFL - Ao Vivo Esporte/Diversos --&gt; --&gt;</title>
-  </programme>
-  <programme channel="ESPN2.br" start="20261227150000 -0300" stop="20261227180000 -0300">
-    <title lang="pt-BR">NFL: Cleveland Browns x Baltimore Ravens - Ao Vivo Esporte/Futebol Americano NO AR --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227150000 -0300" stop="20261227180000 -0300">
     <title lang="pt-BR">NFL: Seattle Seahawks x Carolina Panthers - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
@@ -4706,7 +4682,7 @@
     <title lang="pt-BR">Em Família com Eliana Temporada 1 Episódio 35 O programa apresenta a grande final da segunda temporada do "Show em Família", com duas famílias na dis</title>
   </programme>
   <programme channel="SporTV3.br" start="20261227152000 -0300" stop="20261227171500 -0300">
-    <title lang="pt-BR">Décima Segunda Etapa - Lausanne, Suíça Diamond League Disputa da 12ª etapa do circuito mundial de atletismo, realizado em Lausana, na Suíça. 29 min r</title>
+    <title lang="pt-BR">Décima Segunda Etapa - Lausanne, Suíça Diamond League Disputa da 12ª etapa do circuito mundial de atletismo, realizado em Lausana, na Suíça.</title>
   </programme>
   <programme channel="DiscoveryChannel.br" start="20261227152600 -0300" stop="20261227170500 -0300">
     <title lang="pt-BR">Largados e Pelados - Campeões do Mundo Temporada 1 Episódio 6 Os competidores se deslocam para uma nova zona de sobrevivência patrulhada por hipopóta</title>
@@ -4724,7 +4700,7 @@
     <title lang="pt-BR">Clássicos ESPN O programa resgata conteúdo histórico dos arquivos da ESPN no Brasil e reconta a trajetória de grandes expoentes do esporte por meio d</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227153000 -0300" stop="20261227160000 -0300">
-    <title lang="pt-BR">Show da Rodada da EFL Jornalismo/Esportivo --&gt; --&gt;</title>
+    <title lang="pt-BR">Show da Rodada da EFL Jornalismo/Esportivo Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227153000 -0300" stop="20261227160000 -0300">
     <title lang="pt-BR">Show da Rodada da Premier League Jornalismo/Esportivo --&gt; --&gt;</title>
@@ -4784,16 +4760,13 @@
     <title lang="pt-BR">VT - NFL: Seattle Seahawks x Carolina Panthers Esporte/Futebol Americano --&gt; --&gt;</title>
   </programme>
   <programme channel="RedeTV.br" start="20261227153000 -0300" stop="20261227180000 -0300">
-    <title lang="pt-BR">A Hora do Zap Entertainment Exibição dos vídeos mais divertidos e engraçados da internet. 1 hora 10 min restantes</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227153000 -0300" stop="20261227180000 -0300">
-    <title lang="pt-BR">Jogo das Celebridades Futebol Todas as emoções das partidas do esporte mais popular do planeta. 1 hora 14 min restantes</title>
+    <title lang="pt-BR">A Hora do Zap Entertainment Exibição dos vídeos mais divertidos e engraçados da internet.</title>
   </programme>
   <programme channel="InvestigacaoDiscovery.br" start="20261227154400 -0300" stop="20261227162800 -0300">
     <title lang="pt-BR">People Magazine - Além da Notícia Temporada 6 Episódio 5 - O Assassino do Martelo Em 1984, várias pessoas são assassinadas a marteladas, espalhando o</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227154500 -0300" stop="20261227171000 -0300">
-    <title lang="pt-BR">Sessão Plenária: Sessão do Senado Variedades/Diversos Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
+    <title lang="pt-BR">Sessão Plenária: Sessão do Senado Variedades/Diversos --&gt; --&gt;</title>
   </programme>
   <programme channel="Viva.br" start="20261227155300 -0300" stop="20261227165300 -0300">
     <title lang="pt-BR">Belíssima Soap Uma pessoa visita Aquilino no hospital, e ele fica apavorado; Cyro pede que, por enquanto, Júlia não diga a Érica que ele é o pai dela</title>
@@ -4838,7 +4811,10 @@
     <title lang="pt-BR">Especial: América Brasileña Documentário/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="BandSports.br" start="20261227160000 -0300" stop="20261227170000 -0300">
-    <title lang="pt-BR">World Snooker Tour Destaques e principais acontecimentos de um dos maiores torneios de bilhar do mundo. 19 min restantes</title>
+    <title lang="pt-BR">World Snooker Tour Destaques e principais acontecimentos de um dos maiores torneios de bilhar do mundo.</title>
+  </programme>
+  <programme channel="CNNBrasil.br" start="20261227160000 -0300" stop="20261227170000 -0300">
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</title>
   </programme>
   <programme channel="CanalUOL.br" start="20261227160000 -0300" stop="20261227170000 -0300">
     <title lang="pt-BR">UOL News Especial News Os principais acontecimentos do Brasil e do mundo, com análises e entrevistas exclusivas, no momento em que os fatos acontecem</title>
@@ -4851,9 +4827,6 @@
   </programme>
   <programme channel="ESPN4.br" start="20261227160000 -0300" stop="20261227170000 -0300">
     <title lang="pt-BR">NFL Redzone - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
-  </programme>
-  <programme channel="ESPN4.br" start="20261227160000 -0300" stop="20261227170000 -0300">
-    <title lang="pt-BR">NFL Redzone - Ao Vivo Esporte/Futebol Americano NO AR --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227160000 -0300" stop="20261227170000 -0300">
     <title lang="pt-BR">Especial: Ronaldo 50 Documentário/Esportivo --&gt; --&gt;</title>
@@ -4895,10 +4868,10 @@
     <title lang="pt-BR">VT - Tênis: United Cup: Semifinal Esporte/Tênis --&gt; --&gt;</title>
   </programme>
   <programme channel="GETV.br" start="20261227160000 -0300" stop="20261227180000 -0300">
-    <title lang="pt-BR">Campeonato Brasileiro Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro. 1 hor</title>
+    <title lang="pt-BR">Campeonato Brasileiro Campeonato Brasileiro Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</title>
   </programme>
   <programme channel="SBTNews.br" start="20261227160000 -0300" stop="20261227180000 -0300">
-    <title lang="pt-BR">News Domingo News As principais notícias do domingo, com análises sobre os fatos mais relevantes do Brasil e do mundo. 1 hora 6 min restantes</title>
+    <title lang="pt-BR">News Domingo News As principais notícias do domingo, com análises sobre os fatos mais relevantes do Brasil e do mundo.</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227160000 -0300" stop="20261227183000 -0300">
     <title lang="pt-BR">NHL: Vegas Golden Knights x Minnesota Wild - Ao Vivo Esporte/Hóquei --&gt; --&gt;</title>
@@ -4910,7 +4883,7 @@
     <title lang="pt-BR">Programação TV Justiça Variedades/Diversos --&gt; --&gt;</title>
   </programme>
   <programme channel="TVJustica.br" start="20261227160000 -0300" stop="20261227200000 -0300">
-    <title lang="pt-BR">Programação TV Justiça Variedades/Diversos NO AR --&gt; --&gt;</title>
+    <title lang="pt-BR">Programação TV Justiça Variedades/Diversos Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227160000 -0300" stop="20261227200000 -0300">
     <title lang="pt-BR">Programação TV Senado Variedades/Diversos --&gt; --&gt;</title>
@@ -5002,23 +4975,17 @@
   <programme channel="PremiereClubes.br" start="20261227163000 -0300" stop="20261227170000 -0300">
     <title lang="pt-BR">VT - Mirassol x Bragantino Esporte/Futebol --&gt; --&gt;</title>
   </programme>
-  <programme channel="PremiereClubes.br" start="20261227163000 -0300" stop="20261227170000 -0300">
-    <title lang="pt-BR">VT - Mirassol x Bragantino Esporte/Futebol NO AR --&gt; --&gt;</title>
-  </programme>
   <programme channel="TVCultura.br" start="20261227163000 -0300" stop="20261227170000 -0300">
     <title lang="pt-BR">Pelos Rios - Amazônia Documentary Uma viagem por oito rios da Amazônia revela o turismo comunitário, a culinária, a conservação ambiental e o modo de</title>
   </programme>
   <programme channel="sexprive-brasileirinhas.br" start="20261227163000 -0300" stop="20261227170000 -0300">
-    <title lang="pt-BR">Porn Stars Adults only Acompanhe filmes para lá de salientes com as maiores estrelas da pornografia. 20 min restantes</title>
+    <title lang="pt-BR">Porn Stars Adults only Acompanhe filmes para lá de salientes com as maiores estrelas da pornografia.</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227163000 -0300" stop="20261227171500 -0300">
     <title lang="pt-BR">Especial Indy: Por Dentro do Final Mais Dramático da História das 500 Milhas de Indianápolis Documentário/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227163000 -0300" stop="20261227173000 -0300">
     <title lang="pt-BR">ESPN FIlmes: Saban Documentário/Esportivo --&gt; --&gt;</title>
-  </programme>
-  <programme channel="ESPN5.br" start="20261227163000 -0300" stop="20261227173000 -0300">
-    <title lang="pt-BR">ESPN FIlmes: Saban Documentário/Esportivo NO AR --&gt; --&gt;</title>
   </programme>
   <programme channel="GloboSP.br" start="20261227163000 -0300" stop="20261227173000 -0300">
     <title lang="pt-BR">Xuxa - O Último Voo da Nave Special A turnê celebra os mais de 40 anos de carreira da eterna rainha dos baixinhos, marca a aposentadoria da icônica n</title>
@@ -5036,7 +5003,7 @@
     <title lang="pt-BR">Xuxa - O Último Voo da Nave Special A turnê celebra os mais de 40 anos de carreira da eterna rainha dos baixinhos, marca a aposentadoria da icônica n</title>
   </programme>
   <programme channel="Premiere6.br" start="20261227163000 -0300" stop="20261227180000 -0300">
-    <title lang="pt-BR">Que Coffee Special 1 hora 15 min restantes</title>
+    <title lang="pt-BR">Que Coffee Special</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227163000 -0300" stop="20261227183000 -0300">
     <title lang="pt-BR">VT - Brighton &amp; Hove Albion x Manchester United Esporte/Futebol --&gt; --&gt;</title>
@@ -5063,10 +5030,10 @@
     <title lang="pt-BR">Câmera Indiscreta Temporada 2 Episódio 2 - Sexo no Escritório Acompanhe as histórias mais quentes e molhadas captadas por câmeras bem indiscretas. 17</title>
   </programme>
   <programme channel="Playboy.br" start="20261227164400 -0300" stop="20261227170800 -0300">
-    <title lang="pt-BR">The Campaign Venezuela Temporada 1 Episódio 1 As mulheres mais bonitas da Venezuela exibem seus encantos. 12 min restantes</title>
+    <title lang="pt-BR">The Campaign Venezuela Temporada 1 Episódio 1 As mulheres mais bonitas da Venezuela exibem seus encantos.</title>
   </programme>
   <programme channel="PlayboyHD.br" start="20261227164400 -0300" stop="20261227170800 -0300">
-    <title lang="pt-BR">The Campaign Venezuela Temporada 1 Episódio 1 As mulheres mais bonitas da Venezuela exibem seus encantos. 12 min restantes</title>
+    <title lang="pt-BR">The Campaign Venezuela Temporada 1 Episódio 1 As mulheres mais bonitas da Venezuela exibem seus encantos.</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227164500 -0300" stop="20261227170000 -0300">
     <title lang="pt-BR">Momento ESPN: 20 Anos do Mundial do Inter Documentário/Esportivo --&gt; --&gt;</title>
@@ -5137,8 +5104,8 @@
   <programme channel="TVSenado.br" start="20261227170000 -0300" stop="20261227173000 -0300">
     <title lang="pt-BR">Ecosenado Variedades/Meio Ambiente --&gt; --&gt;</title>
   </programme>
-  <programme channel="TVSenado.br" start="20261227170000 -0300" stop="20261227173000 -0300">
-    <title lang="pt-BR">Ecosenado Variedades/Meio Ambiente NO AR --&gt; --&gt;</title>
+  <programme channel="CNNBrasil.br" start="20261227170000 -0300" stop="20261227180000 -0300">
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</title>
   </programme>
   <programme channel="CanalUOL.br" start="20261227170000 -0300" stop="20261227180000 -0300">
     <title lang="pt-BR">Divã de CNPJ Interview Facundo Guerra entrevista empresários de diferentes ramos para entender quais são as dores, necessidades e caminhos dos que bu</title>
@@ -5162,7 +5129,7 @@
     <title lang="pt-BR">Bola da Vez: Felipe Drugovich Jornalismo/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227170000 -0300" stop="20261227180000 -0300">
-    <title lang="pt-BR">Especial: América Brasileña Documentário/Esportivo Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
+    <title lang="pt-BR">Especial: América Brasileña Documentário/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227170000 -0300" stop="20261227180000 -0300">
     <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo --&gt; --&gt;</title>
@@ -5186,9 +5153,6 @@
     <title lang="pt-BR">VT - Porto x Nacional Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227170000 -0300" stop="20261227193000 -0300">
-    <title lang="pt-BR">VT - NBA: Memphis Grizzlies x LA Clippers Esporte/Basquete --&gt; --&gt;</title>
-  </programme>
-  <programme channel="ESPN3.br" start="20261227170000 -0300" stop="20261227193000 -0300">
     <title lang="pt-BR">VT - NFL: Houston Texans x Green Bay Packers Esporte/Futebol Americano --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227170000 -0300" stop="20261227193000 -0300">
@@ -5207,7 +5171,7 @@
     <title lang="pt-BR">Largados e Pelados - Campeões do Mundo Temporada 1 Episódio 7 - Foco ou Saia Sobrevivencialistas devem construir e usar a arma primitiva atlatls em u</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227170500 -0300" stop="20261227191500 -0300">
-    <title lang="pt-BR">Aston Villa x Liverpool - Ao Vivo Esporte/Futebol Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
+    <title lang="pt-BR">Aston Villa x Liverpool - Ao Vivo Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="Playboy.br" start="20261227170800 -0300" stop="20261227173200 -0300">
     <title lang="pt-BR">The Campaign Venezuela Temporada 1 Episódio 2 O sangue latino corre quente nas veias destas deusas da sensualidade. A criatividade de um fotógrafo e</title>
@@ -5304,9 +5268,6 @@
   </programme>
   <programme channel="ESPN5.br" start="20261227173000 -0300" stop="20261227183000 -0300">
     <title lang="pt-BR">Bola da Vez: Sylvinho Jornalismo/Esportivo --&gt; --&gt;</title>
-  </programme>
-  <programme channel="ESPN5.br" start="20261227173000 -0300" stop="20261227183000 -0300">
-    <title lang="pt-BR">ESPN FIlmes: Saban Documentário/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227173000 -0300" stop="20261227183000 -0300">
     <title lang="pt-BR">VT - Mirassol x Cruzeiro Esporte/Futebol --&gt; --&gt;</title>
@@ -5446,6 +5407,9 @@
   <programme channel="tv.assembleia.piaui.br" start="20261227180000 -0300" stop="20261227183000 -0300">
     <title lang="pt-BR">– JORNAL ALEPI 2ª EDIÇÃO - AO VIVO</title>
   </programme>
+  <programme channel="CNNBrasil.br" start="20261227180000 -0300" stop="20261227190000 -0300">
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</title>
+  </programme>
   <programme channel="ESPN3.br" start="20261227180000 -0300" stop="20261227190000 -0300">
     <title lang="pt-BR">Fórmula E - Prévia da Temporada Esporte/Automobilismo --&gt; --&gt;</title>
   </programme>
@@ -5494,9 +5458,6 @@
   <programme channel="ESPN2.br" start="20261227180000 -0300" stop="20261227200000 -0300">
     <title lang="pt-BR">O.J.: Made in America Documentário/Esportivo --&gt; --&gt;</title>
   </programme>
-  <programme channel="ESPN2.br" start="20261227180000 -0300" stop="20261227200000 -0300">
-    <title lang="pt-BR">O.J.: Made in America Documentário/Esportivo Publicidade: Descobrir mais Esporte TV aberta Portugal Notícias de basquete Material Basquete Notícias D</title>
-  </programme>
   <programme channel="ESPN3.br" start="20261227180000 -0300" stop="20261227200000 -0300">
     <title lang="pt-BR">VT - Tênis: United Cup: EUA x Croácia Esporte/Tênis --&gt; --&gt;</title>
   </programme>
@@ -5509,9 +5470,6 @@
   <programme channel="ESPN5.br" start="20261227180000 -0300" stop="20261227200000 -0300">
     <title lang="pt-BR">VT - Tênis: United Cup: Quartas-de-Final Esporte/Tênis --&gt; --&gt;</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227180000 -0300" stop="20261227200000 -0300">
-    <title lang="pt-BR">Jogo das Estrelas Futebol Todas as emoções das partidas do esporte mais popular do planeta.</title>
-  </programme>
   <programme channel="ESPN3.br" start="20261227180000 -0300" stop="20261227203000 -0300">
     <title lang="pt-BR">Futebol Americano Universitário: Penn State x Kentucky - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
   </programme>
@@ -5519,10 +5477,10 @@
     <title lang="pt-BR">Las Vegas Raiders x Tennessee Titans NFL Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA.</title>
   </programme>
   <programme channel="GETV.br" start="20261227180000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">GE TV Special</title>
+    <title lang="pt-BR">GE TV Special 34 min restantes</title>
   </programme>
   <programme channel="Premiere6.br" start="20261227180000 -0300" stop="20261227223000 -0300">
-    <title lang="pt-BR">Las Vegas Raiders x Tennessee Titans NFL Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA.</title>
+    <title lang="pt-BR">Las Vegas Raiders x Tennessee Titans NFL Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA. 1 hora 2 min</title>
   </programme>
   <programme channel="Multishow.br" start="20261227180400 -0300" stop="20261227183700 -0300">
     <title lang="pt-BR">Tapas &amp; Beijos Temporada 3 Episódio 13 - Um Suposto Aniversário Estremece a Amizade de Armane e Jorge A amizade de Armando e Jorge fica estremecida d</title>
@@ -5557,9 +5515,6 @@
   <programme channel="ESPN2.br" start="20261227182500 -0300" stop="20261227192500 -0300">
     <title lang="pt-BR">NFL: Philadelphia Eagles x San Francisco 49ers - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
   </programme>
-  <programme channel="ESPN2.br" start="20261227182500 -0300" stop="20261227192500 -0300">
-    <title lang="pt-BR">NFL: San Francisco 49ers x Kansas City Chiefs - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
-  </programme>
   <programme channel="ESPN2.br" start="20261227183000 -0300" stop="20261227184500 -0300">
     <title lang="pt-BR">Momento CBTênis Esporte/Diversos --&gt; --&gt;</title>
   </programme>
@@ -5583,9 +5538,6 @@
   </programme>
   <programme channel="PremiereClubes.br" start="20261227183000 -0300" stop="20261227190000 -0300">
     <title lang="pt-BR">VT - Remo x Palmeiras Esporte/Futebol --&gt; --&gt;</title>
-  </programme>
-  <programme channel="PremiereClubes.br" start="20261227183000 -0300" stop="20261227190000 -0300">
-    <title lang="pt-BR">VT - Remo x Palmeiras Esporte/Futebol Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227183000 -0300" stop="20261227190000 -0300">
     <title lang="pt-BR">VT - Santos x Mirassol Esporte/Futebol --&gt; --&gt;</title>
@@ -5616,9 +5568,6 @@
   </programme>
   <programme channel="ESPN5.br" start="20261227183000 -0300" stop="20261227193000 -0300">
     <title lang="pt-BR">VT - NFL: Seattle Seahawks x Carolina Panthers Esporte/Futebol Americano --&gt; --&gt;</title>
-  </programme>
-  <programme channel="ESPN5.br" start="20261227183000 -0300" stop="20261227193000 -0300">
-    <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227183000 -0300" stop="20261227193000 -0300">
     <title lang="pt-BR">VT - Vasco x Bahia Esporte/Futebol --&gt; --&gt;</title>
@@ -5749,6 +5698,9 @@
   <programme channel="MeioNorteHD.br" start="20261227190000 -0300" stop="20261227195000 -0300">
     <title lang="pt-BR">Elementary Temporada 1 Episódio 18 - Déjà-Vu Watson assume seu primeiro caso, o desaparecimento de uma mulher que deixou um vídeo mencionando um assa</title>
   </programme>
+  <programme channel="CNNBrasil.br" start="20261227190000 -0300" stop="20261227200000 -0300">
+    <title lang="pt-BR">World Sport Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os reda</title>
+  </programme>
   <programme channel="Cancaonova.br" start="20261227190000 -0300" stop="20261227200000 -0300">
     <title lang="pt-BR">Minha Família É Assim Religious Acompanhe debates sobre assuntos relacionados à família, desde a educação dos filhos até questões atuais. Tudo com ba</title>
   </programme>
@@ -5786,7 +5738,7 @@
     <title lang="pt-BR">VT - Como x Lazio Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227190000 -0300" stop="20261227210000 -0300">
-    <title lang="pt-BR">VT - Sheffield United x Middlesbrough Esporte/Futebol Publicidade: Descobrir mais Guia programação TV Transmissões esportivas Assinatura streaming TV</title>
+    <title lang="pt-BR">VT - Sheffield United x Middlesbrough Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="SBTNews.br" start="20261227190000 -0300" stop="20261227210000 -0300">
     <title lang="pt-BR">News Domingo News As principais notícias do domingo, com análises sobre os fatos mais relevantes do Brasil e do mundo.</title>
@@ -5848,14 +5800,8 @@
   <programme channel="ESPN2.br" start="20261227192500 -0300" stop="20261227213000 -0300">
     <title lang="pt-BR">NFL: Philadelphia Eagles x San Francisco 49ers - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
   </programme>
-  <programme channel="ESPN2.br" start="20261227192500 -0300" stop="20261227213000 -0300">
-    <title lang="pt-BR">NFL: San Francisco 49ers x Kansas City Chiefs - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
-  </programme>
   <programme channel="CanalUOL.br" start="20261227193000 -0300" stop="20261227200000 -0300">
     <title lang="pt-BR">Profissão Montanhista Outdoors A rotina profissional de Eliseu Frechou, um dos mais importantes nomes do montanhismo brasileiro. O escalador apresent</title>
-  </programme>
-  <programme channel="ESPN3.br" start="20261227193000 -0300" stop="20261227200000 -0300">
-    <title lang="pt-BR">Clássicos ESPN Esporte/Diversos --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227193000 -0300" stop="20261227200000 -0300">
     <title lang="pt-BR">F1: The Inside Line Esporte/Automobilismo --&gt; --&gt;</title>
@@ -5885,9 +5831,6 @@
     <title lang="pt-BR">VT - Mirassol x Bahia Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227193000 -0300" stop="20261227200000 -0300">
-    <title lang="pt-BR">VT - Mirassol x Bahia Esporte/Futebol Publicidade: Descobrir mais TV por assinatura Aplicativo guia TV Notícias Desporto (adsbygoogle = window.adsbyg</title>
-  </programme>
-  <programme channel="PremiereClubes.br" start="20261227193000 -0300" stop="20261227200000 -0300">
     <title lang="pt-BR">VT - Mirassol x Chapecoense Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="TVCultura.br" start="20261227193000 -0300" stop="20261227200000 -0300">
@@ -5903,7 +5846,7 @@
     <title lang="pt-BR">VT - Nascar Brasil: Etapa de Londrina Esporte/Automobilismo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227193000 -0300" stop="20261227203000 -0300">
-    <title lang="pt-BR">VT - NASCAR Brasil: Etapa de Velocitta Esporte/Automobilismo Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
+    <title lang="pt-BR">VT - NASCAR Brasil: Etapa de Velocitta Esporte/Automobilismo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227193000 -0300" stop="20261227203000 -0300">
     <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo --&gt; --&gt;</title>
@@ -5948,7 +5891,7 @@
     <title lang="pt-BR">- CINE ALEPI - FAROESTE</title>
   </programme>
   <programme channel="JovemPanNews.br" start="20261227193000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Fast News - 3ª Edição News Notícia rápida e objetiva com os principais acontecimentos do Brasil e do mundo, com cobertura dinâmica e atualizada. 22:0</title>
+    <title lang="pt-BR">Fast News - 3ª Edição News Notícia rápida e objetiva com os principais acontecimentos do Brasil e do mundo, com cobertura dinâmica e atualizada. 23 m</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227194000 -0300" stop="20261227204000 -0300">
     <title lang="pt-BR">Futebol Americano Universitário: Oklahoma State x Clemson - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
@@ -5996,16 +5939,22 @@
     <title lang="pt-BR">VT - Santos x Atlético-MG Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227200000 -0300" stop="20261227203000 -0300">
-    <title lang="pt-BR">Agenda Econômica Jornalismo/Informativo --&gt; --&gt;</title>
+    <title lang="pt-BR">Agenda Econômica Jornalismo/Informativo Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227200000 -0300" stop="20261227203000 -0300">
     <title lang="pt-BR">Assunto de Estado Séries/Documentário --&gt; --&gt;</title>
+  </programme>
+  <programme channel="TVSenado.br" start="20261227200000 -0300" stop="20261227203000 -0300">
+    <title lang="pt-BR">Assunto de Estado Séries/Documentário Publicidade: Descobrir mais Notícias entretenimento TV Publicidade em TV Programação TV Globo Filmes em cartaz</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227200000 -0300" stop="20261227203000 -0300">
     <title lang="pt-BR">Em Discussão Variedades/Debate --&gt; --&gt;</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227200000 -0300" stop="20261227203000 -0300">
     <title lang="pt-BR">Que Brasil é Este? Variedades/Entrevista --&gt; --&gt;</title>
+  </programme>
+  <programme channel="CNNBrasil.br" start="20261227200000 -0300" stop="20261227210000 -0300">
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</title>
   </programme>
   <programme channel="Cancaonova.br" start="20261227200000 -0300" stop="20261227210000 -0300">
     <title lang="pt-BR">Repórter Canção Nova News Fique por dentro dos acontecimentos cotidianos sob uma nova visão, além de acompanhar reportagens especiais e uma retrospec</title>
@@ -6032,9 +5981,6 @@
     <title lang="pt-BR">VT - NFL: Seattle Seahawks x Carolina Panthers Esporte/Futebol Americano --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227200000 -0300" stop="20261227210000 -0300">
-    <title lang="pt-BR">Laver Cup Review Show Esporte/Tênis --&gt; --&gt;</title>
-  </programme>
-  <programme channel="ESPN3.br" start="20261227200000 -0300" stop="20261227210000 -0300">
     <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227200000 -0300" stop="20261227210000 -0300">
@@ -6045,9 +5991,6 @@
   </programme>
   <programme channel="PremiereClubes.br" start="20261227200000 -0300" stop="20261227210000 -0300">
     <title lang="pt-BR">Giro Da Rodada - Brasileirão - 24ª Rodada Jornalismo/Esportivo --&gt; --&gt;</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227200000 -0300" stop="20261227210000 -0300">
-    <title lang="pt-BR">Troca de Passes O dia a dia do esporte e as principais notícias pelo país.</title>
   </programme>
   <programme channel="TVCultura.br" start="20261227200000 -0300" stop="20261227210000 -0300">
     <title lang="pt-BR">Café Filosófico Educational Encontros promovidos para levar ao público o debate de assuntos ligados à psicanálise e à filosofia. Discussão das princi</title>
@@ -6062,13 +6005,13 @@
     <title lang="pt-BR">Encontro de Craques O programa recebe convidados do mundo esportivo e celebridades para uma conversa bem-humorada cheia de conteúdo, histórias e tema</title>
   </programme>
   <programme channel="Band.br" start="20261227200000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Perrengue na Band Entertainment Os mais divertidos quadros e reportagens por um grupo de amigos engraçados e debochados.</title>
+    <title lang="pt-BR">Perrengue na Band Entertainment Os mais divertidos quadros e reportagens por um grupo de amigos engraçados e debochados. 27 min restantes</title>
   </programme>
   <programme channel="BandPiaui.br" start="20261227200000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Perrengue na Band Entertainment Os mais divertidos quadros e reportagens por um grupo de amigos engraçados e debochados.</title>
+    <title lang="pt-BR">Perrengue na Band Entertainment Os mais divertidos quadros e reportagens por um grupo de amigos engraçados e debochados. 36 min restantes</title>
   </programme>
   <programme channel="CanalUOL.br" start="20261227200000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Ajax x Sion UEFA Conference League Disputa do terceiro maior torneio de futebol da Europa, administrado pela UEFA.</title>
+    <title lang="pt-BR">Ajax x Sion UEFA Conference League Disputa do terceiro maior torneio de futebol da Europa, administrado pela UEFA. 23 min restantes</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227200000 -0300" stop="20261227220000 -0300">
     <title lang="pt-BR">Monday Night Countdown - Ao Vivo Jornalismo/Esportivo --&gt; --&gt;</title>
@@ -6104,13 +6047,16 @@
     <title lang="pt-BR">Programação TV Justiça Variedades/Diversos domingo, 3/1 --&gt; --&gt;</title>
   </programme>
   <programme channel="TVJustica.br" start="20261227200000 -0300" stop="20261228000000 -0300">
-    <title lang="pt-BR">Programação TV Justiça Variedades/Diversos Publicidade: Descobrir mais Notícias entretenimento TV Publicidade em TV Programação TV Globo Filmes em ca</title>
+    <title lang="pt-BR">Programação TV Justiça Variedades/Diversos NO AR segunda-feira, 28/12 --&gt; --&gt;</title>
   </programme>
   <programme channel="TVJustica.br" start="20261227200000 -0300" stop="20261228000000 -0300">
     <title lang="pt-BR">Programação TV Justiça Variedades/Diversos quarta-feira, 30/12 --&gt; --&gt;</title>
   </programme>
   <programme channel="TVJustica.br" start="20261227200000 -0300" stop="20261228000000 -0300">
     <title lang="pt-BR">Programação TV Justiça Variedades/Diversos quarta-feira, 6/1 --&gt; --&gt;</title>
+  </programme>
+  <programme channel="TVJustica.br" start="20261227200000 -0300" stop="20261228000000 -0300">
+    <title lang="pt-BR">Programação TV Justiça Variedades/Diversos quinta-feira, 31/12 --&gt; --&gt;</title>
   </programme>
   <programme channel="TVJustica.br" start="20261227200000 -0300" stop="20261228000000 -0300">
     <title lang="pt-BR">Programação TV Justiça Variedades/Diversos quinta-feira, 7/1 --&gt; --&gt;</title>
@@ -6120,9 +6066,6 @@
   </programme>
   <programme channel="TVJustica.br" start="20261227200000 -0300" stop="20261228000000 -0300">
     <title lang="pt-BR">Programação TV Justiça Variedades/Diversos sábado, 9/1 --&gt; --&gt;</title>
-  </programme>
-  <programme channel="TVJustica.br" start="20261227200000 -0300" stop="20261228000000 -0300">
-    <title lang="pt-BR">Programação TV Justiça Variedades/Diversos segunda-feira, 28/12 --&gt; --&gt;</title>
   </programme>
   <programme channel="TVJustica.br" start="20261227200000 -0300" stop="20261228000000 -0300">
     <title lang="pt-BR">Programação TV Justiça Variedades/Diversos segunda-feira, 4/1 --&gt; --&gt;</title>
@@ -6176,7 +6119,7 @@
     <title lang="pt-BR">A Grande Família Temporada 1 Episódio 31 - Isso É Coisa de Homem? Agostinho fala para a família Silva que Tuco é homossexual. Tuco explica que está u</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227203000 -0300" stop="20261227210000 -0300">
-    <title lang="pt-BR">Show da Rodada da EFL Jornalismo/Esportivo --&gt; --&gt;</title>
+    <title lang="pt-BR">Show da Rodada da EFL Jornalismo/Esportivo Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227203000 -0300" stop="20261227210000 -0300">
     <title lang="pt-BR">Sportscenter Abre o Jogo: NBA - Ao Vivo Jornalismo/Esportivo --&gt; --&gt;</title>
@@ -6217,14 +6160,8 @@
   <programme channel="TVSenado.br" start="20261227203000 -0300" stop="20261227210000 -0300">
     <title lang="pt-BR">Tela Brasil Documentário/Diversos --&gt; --&gt;</title>
   </programme>
-  <programme channel="TVSenado.br" start="20261227203000 -0300" stop="20261227210000 -0300">
-    <title lang="pt-BR">Tela Brasil Documentário/Diversos Publicidade: Descobrir mais Guia programação TV Assinatura streaming TV Canais em Direto (adsbygoogle = window.adsb</title>
-  </programme>
   <programme channel="ESPN3.br" start="20261227203000 -0300" stop="20261227213000 -0300">
     <title lang="pt-BR">Tênis: United Cup: Semifinal - Ao Vivo Esporte/Tênis --&gt; --&gt;</title>
-  </programme>
-  <programme channel="ESPN5.br" start="20261227203000 -0300" stop="20261227213000 -0300">
-    <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227203000 -0300" stop="20261227213000 -0300">
     <title lang="pt-BR">VT - Chapecoense x Coritiba Esporte/Futebol --&gt; --&gt;</title>
@@ -6248,16 +6185,16 @@
     <title lang="pt-BR">VT - Nascar Cup Series: Play-offs: GP de Bristol Esporte/Automobilismo --&gt; --&gt;</title>
   </programme>
   <programme channel="GloboSP.br" start="20261227203000 -0300" stop="20261227233500 -0300">
-    <title lang="pt-BR">Fantástico Newsmagazine Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência.</title>
+    <title lang="pt-BR">Fantástico Newsmagazine Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência. 2 hor</title>
   </programme>
   <programme channel="RedeGloboTeresina.br" start="20261227203000 -0300" stop="20261227233500 -0300">
-    <title lang="pt-BR">Fantástico Newsmagazine Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência.</title>
+    <title lang="pt-BR">Fantástico Newsmagazine Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência. 1 hor</title>
   </programme>
   <programme channel="TVAlvoradaDoSul.br" start="20261227203000 -0300" stop="20261227233500 -0300">
-    <title lang="pt-BR">Fantástico Newsmagazine Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência.</title>
+    <title lang="pt-BR">Fantástico Newsmagazine Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência. 1 hor</title>
   </programme>
   <programme channel="TVClube.br" start="20261227203000 -0300" stop="20261227233500 -0300">
-    <title lang="pt-BR">Fantástico Newsmagazine Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência.</title>
+    <title lang="pt-BR">Fantástico Newsmagazine Em forma de revista eletrônica, o programa mistura jornalismo, denúncia, esporte, humor, dramaturgia, música e ciência. 2 hor</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227203200 -0300" stop="20261227210000 -0300">
     <title lang="pt-BR">Leituras Variedades/Entrevista --&gt; --&gt;</title>
@@ -6275,7 +6212,7 @@
     <title lang="pt-BR">Futebol Americano Universitário: Oklahoma State x Clemson - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
   </programme>
   <programme channel="VenusTV.br" start="20261227204100 -0300" stop="20261227221100 -0300">
-    <title lang="pt-BR">Só o A..l Satisfará Estas Estudantes Adults only / 2025 Gatas sensuais querem brincar gostoso na porta traseira.</title>
+    <title lang="pt-BR">Só o A..l Satisfará Estas Estudantes Adults only / 2025 Gatas sensuais querem brincar gostoso na porta traseira. 31 min restantes</title>
   </programme>
   <programme channel="InvestigacaoDiscovery.br" start="20261227204700 -0300" stop="20261227213100 -0300">
     <title lang="pt-BR">Férias Mortais Temporada 1 Episódio 3 - Desaparecida em Myrtle Beach As férias de primavera de uma adolescente em Myrtle Beach tomam um rumo sombrio</title>
@@ -6302,7 +6239,7 @@
     <title lang="pt-BR">Senadoc: Boto Fé - Petencostalismo Documentário/Diversos --&gt; --&gt;</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227210000 -0300" stop="20261227212800 -0300">
-    <title lang="pt-BR">Senadoc: Boto Fé - Protestante - Luteranos Documentário/Diversos --&gt; --&gt;</title>
+    <title lang="pt-BR">Senadoc: Boto Fé - Protestante - Luteranos Documentário/Diversos Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227210000 -0300" stop="20261227213000 -0300">
     <title lang="pt-BR">NBA Action Esporte/Basquete --&gt; --&gt;</title>
@@ -6338,7 +6275,7 @@
     <title lang="pt-BR">Senadoc: Boto Fé - Budismo Documentário/Diversos --&gt; --&gt;</title>
   </programme>
   <programme channel="sexprive-brasileirinhas.br" start="20261227210000 -0300" stop="20261227213000 -0300">
-    <title lang="pt-BR">Celebridades Adults only Saiba tudo sobre os famosos que decidiram se aventurar no universo pornô.</title>
+    <title lang="pt-BR">Celebridades Adults only Saiba tudo sobre os famosos que decidiram se aventurar no universo pornô. 6 min restantes</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261227210000 -0300" stop="20261227213000 -0300">
     <title lang="pt-BR">- APAE</title>
@@ -6346,11 +6283,14 @@
   <programme channel="tv.assembleia.piaui.br" start="20261227210000 -0300" stop="20261227213000 -0300">
     <title lang="pt-BR">– MATUTANDO</title>
   </programme>
+  <programme channel="CNNBrasil.br" start="20261227210000 -0300" stop="20261227220000 -0300">
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN. 23 min rest</title>
+  </programme>
   <programme channel="Cancaonova.br" start="20261227210000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Luz para os Meus Passos Special Baseada na "Lectio Divina", obra apresenta lições que devem ser feitas a cada dia.</title>
+    <title lang="pt-BR">Luz para os Meus Passos Special Baseada na "Lectio Divina", obra apresenta lições que devem ser feitas a cada dia. 37 min restantes</title>
   </programme>
   <programme channel="ESPN.br" start="20261227210000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Resenha ESPN Sports talk Atletas da atualidade e do passado participam de bate-papo descontraído e cheio de boas histórias.</title>
+    <title lang="pt-BR">Resenha ESPN Sports talk Atletas da atualidade e do passado participam de bate-papo descontraído e cheio de boas histórias. 35 min restantes</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227210000 -0300" stop="20261227220000 -0300">
     <title lang="pt-BR">ESPN League - Ao Vivo Esporte/Diversos --&gt; --&gt;</title>
@@ -6359,7 +6299,7 @@
     <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227210000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo --&gt; --&gt;</title>
+    <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227210000 -0300" stop="20261227220000 -0300">
     <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo --&gt; --&gt;</title>
@@ -6368,7 +6308,7 @@
     <title lang="pt-BR">VT - Internacional x Grêmio Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="SBTNews.br" start="20261227210000 -0300" stop="20261227220000 -0300">
-    <title lang="pt-BR">Poder em Foco Interview Confira as entrevistas com personalidades da política brasileira.</title>
+    <title lang="pt-BR">Poder em Foco Interview Confira as entrevistas com personalidades da política brasileira. 22 min restantes</title>
   </programme>
   <programme channel="TVCultura.br" start="20261227210000 -0300" stop="20261227220000 -0300">
     <title lang="pt-BR">Persona Interview Os aspectos da vida pessoal e da carreira de personalidades do teatro, bem como as suas impressões sobre o ofício. As entrevistas s</title>
@@ -6377,7 +6317,7 @@
     <title lang="pt-BR">- SARAU 17.1</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227210000 -0300" stop="20261227221500 -0300">
-    <title lang="pt-BR">Senadoc: Ecossistemas de Inovação Documentário/Diversos --&gt; --&gt;</title>
+    <title lang="pt-BR">Senadoc: Ecossistemas de Inovação Documentário/Diversos NO AR --&gt; --&gt;</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227210000 -0300" stop="20261227221800 -0300">
     <title lang="pt-BR">Senadoc: Mussum - Um Filme do Cacildis Documentário/Diversos --&gt; --&gt;</title>
@@ -6387,9 +6327,6 @@
   </programme>
   <programme channel="SextremeBrazil.br" start="20261227210000 -0300" stop="20261227223000 -0300">
     <title lang="pt-BR">G..a Dentro de Mim - Preciso Sentir Adults only Mulheres incrivelmente sensuais que anseiam por algo especial: a sensação de um orgasmo quente e espe</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227210000 -0300" stop="20261227223000 -0300">
-    <title lang="pt-BR">Zico, o Samurai de Quintino Documentary / 2025 Um documentário íntimo sobre Zico revela o ídolo do Flamengo e da seleção brasileira por arquivos inéd</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227210000 -0300" stop="20261227223500 -0300">
     <title lang="pt-BR">Senadoc: Crônica da Demolição Documentário/Diversos --&gt; --&gt;</title>
@@ -6422,7 +6359,7 @@
     <title lang="pt-BR">NHL: Chicago Blackhawks x New York Rangers - Ao Vivo Esporte/Hóquei --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227210000 -0300" stop="20261227233000 -0300">
-    <title lang="pt-BR">NHL: Boston Bruins x New Jersey Devils - Ao Vivo Esporte/Hóquei --&gt; --&gt;</title>
+    <title lang="pt-BR">NHL: Boston Bruins x New Jersey Devils - Ao Vivo Esporte/Hóquei NO AR --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227210000 -0300" stop="20261227233000 -0300">
     <title lang="pt-BR">NHL: Pittsburgh Penguins x Montreal Canadiens - Ao Vivo Esporte/Hóquei --&gt; --&gt;</title>
@@ -6440,7 +6377,7 @@
     <title lang="pt-BR">Vai que Cola Temporada 4 Episódio 11 - Subúrbio Adventure Valdo organiza com Gabi do Lins um passeio para velhinhos na zona norte denominado "Subúrbi</title>
   </programme>
   <programme channel="SporTV2.br" start="20261227210500 -0300" stop="20261227223000 -0300">
-    <title lang="pt-BR">Pré-Jogo As últimas informações, as escalações, as análises táticas, destaques individuais e todo o clima dentro e fora de campo.</title>
+    <title lang="pt-BR">Pré-Jogo As últimas informações, as escalações, as análises táticas, destaques individuais e todo o clima dentro e fora de campo. 59 min restantes 22</title>
   </programme>
   <programme channel="SexyHot.br" start="20261227210900 -0300" stop="20261227220700 -0300">
     <title lang="pt-BR">Nosso 1º Pornô Adults only / 2024 Um casal que adora filmar a própria transa chama um diretor profissional para gravar uma cena. Um vídeo na pegada a</title>
@@ -6455,13 +6392,13 @@
     <title lang="pt-BR">Premonição 3 Horror / 2006 / 5.8 Seis anos depois que um grupo de estudantes enganam pela primeira vez a morte, uma adolescente tem o pressentimento</title>
   </programme>
   <programme channel="Playboy.br" start="20261227212500 -0300" stop="20261227214900 -0300">
-    <title lang="pt-BR">The Campaign Venezuela Temporada 1 Episódio 1 As mulheres mais bonitas da Venezuela exibem seus encantos.</title>
+    <title lang="pt-BR">The Campaign Venezuela Temporada 1 Episódio 1 As mulheres mais bonitas da Venezuela exibem seus encantos. 9 min restantes</title>
   </programme>
   <programme channel="PlayboyHD.br" start="20261227212500 -0300" stop="20261227214900 -0300">
-    <title lang="pt-BR">The Campaign Venezuela Temporada 1 Episódio 1 As mulheres mais bonitas da Venezuela exibem seus encantos.</title>
+    <title lang="pt-BR">The Campaign Venezuela Temporada 1 Episódio 1 As mulheres mais bonitas da Venezuela exibem seus encantos. 9 min restantes</title>
   </programme>
   <programme channel="SporTV3.br" start="20261227212500 -0300" stop="20261227232500 -0300">
-    <title lang="pt-BR">GP de São Paulo Fórmula 1 Todas as emoções da mais prestigiada competição de automobilismo do planeta, a Fórmula 1.</title>
+    <title lang="pt-BR">GP de São Paulo Fórmula 1 Todas as emoções da mais prestigiada competição de automobilismo do planeta, a Fórmula 1. 1 hora 55 min restantes</title>
   </programme>
   <programme channel="TVSenado.br" start="20261227212700 -0300" stop="20261227220900 -0300">
     <title lang="pt-BR">Senadoc: Serra da Capivara Documentário/Diversos --&gt; --&gt;</title>
@@ -6503,6 +6440,9 @@
     <title lang="pt-BR">VT - Fluminense x Flamengo Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227213000 -0300" stop="20261227220000 -0300">
+    <title lang="pt-BR">VT - Fluminense x Flamengo Esporte/Futebol NO AR --&gt; --&gt;</title>
+  </programme>
+  <programme channel="PremiereClubes.br" start="20261227213000 -0300" stop="20261227220000 -0300">
     <title lang="pt-BR">VT - Santos x Flamengo Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227213000 -0300" stop="20261227220000 -0300">
@@ -6527,7 +6467,7 @@
     <title lang="pt-BR">- SOB OUTRO OLHAR</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227213000 -0300" stop="20261227223000 -0300">
-    <title lang="pt-BR">Futebol Americano Universitário: Baylor x Missouri - Ao Vivo Esporte/Futebol Americano Publicidade: (adsbygoogle = window.adsbygoogle || []).push({})</title>
+    <title lang="pt-BR">Futebol Americano Universitário: Baylor x Missouri - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227213000 -0300" stop="20261227223000 -0300">
     <title lang="pt-BR">Futebol Americano Universitário: Iowa State x LSU - Ao Vivo Esporte/Futebol Americano --&gt; --&gt;</title>
@@ -6545,7 +6485,7 @@
     <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227213000 -0300" stop="20261227223000 -0300">
-    <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo Publicidade: Descobrir mais ESPN 5 Transmissões ESPN Programação ESPN (adsbygoogle = window.ads</title>
+    <title lang="pt-BR">Yaras, as Guerreiras do Brasil Documentário/Esportivo NO AR --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227213000 -0300" stop="20261227223000 -0300">
     <title lang="pt-BR">VT - Vitória x Flamengo Esporte/Futebol --&gt; --&gt;</title>
@@ -6559,6 +6499,9 @@
   <programme channel="ESPN2.br" start="20261227213000 -0300" stop="20261227233000 -0300">
     <title lang="pt-BR">O.J.: Made in America Documentário/Esportivo --&gt; --&gt;</title>
   </programme>
+  <programme channel="ESPN2.br" start="20261227213000 -0300" stop="20261227233000 -0300">
+    <title lang="pt-BR">O.J.: Made in America Documentário/Esportivo NO AR --&gt; --&gt;</title>
+  </programme>
   <programme channel="ESPN4.br" start="20261227213000 -0300" stop="20261227233000 -0300">
     <title lang="pt-BR">MotoGP: GP do Japão Esporte/Motociclismo --&gt; --&gt;</title>
   </programme>
@@ -6566,7 +6509,7 @@
     <title lang="pt-BR">VT - Chelsea x Newcastle Esporte/Futebol --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227213000 -0300" stop="20261227233000 -0300">
-    <title lang="pt-BR">VT - Manchester United x Nottingham Forest Esporte/Futebol --&gt; --&gt;</title>
+    <title lang="pt-BR">VT - Manchester United x Nottingham Forest Esporte/Futebol NO AR --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227213000 -0300" stop="20261227233000 -0300">
     <title lang="pt-BR">VT - Napoli x Cagliari Esporte/Futebol --&gt; --&gt;</title>
@@ -6658,6 +6601,9 @@
   <programme channel="tv.assembleia.piaui.br" start="20261227220000 -0300" stop="20261227223000 -0300">
     <title lang="pt-BR">- APAE - REPRISE</title>
   </programme>
+  <programme channel="CNNBrasil.br" start="20261227220000 -0300" stop="20261227230000 -0300">
+    <title lang="pt-BR">CNN New Year's Eve Live Holiday Anderson Cooper e Andy Cohen apresentam juntos o especial de Ano-Novo da CNN, ao vivo da Times Square, em Nova York,</title>
+  </programme>
   <programme channel="Cancaonova.br" start="20261227220000 -0300" stop="20261227230000 -0300">
     <title lang="pt-BR">Shows Canção Nova Religious Momento de louvor, oração e animação com canções ministradas por músicos católicos.</title>
   </programme>
@@ -6704,7 +6650,7 @@
     <title lang="pt-BR">Crystal Palace x Arsenal Campeonato Inglês Todas as emoções da Premier League, a divisão de elite do futebol masculino de clubes na Inglaterra. Dispu</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227220000 -0300" stop="20261228000000 -0300">
-    <title lang="pt-BR">VT - Sheffield United x Middlesbrough Esporte/Futebol Publicidade: Descobrir mais Transmissão de desporto ESPN 3 Notícias desportivas Reportagens des</title>
+    <title lang="pt-BR">VT - Sheffield United x Middlesbrough Esporte/Futebol terça-feira, 29/12 --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227220000 -0300" stop="20261228000000 -0300">
     <title lang="pt-BR">VT - Fulham x Tottenham Hotspur Esporte/Futebol quinta-feira, 7/1 --&gt; --&gt;</title>
@@ -6725,7 +6671,7 @@
     <title lang="pt-BR">NBA: Los Angeles Lakers x Chicago Bulls - Ao Vivo Esporte/Basquete domingo, 3/1 --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227220000 -0300" stop="20261228003000 -0300">
-    <title lang="pt-BR">NBA: Cleveland Cavaliers x Boston Celtics - Ao Vivo Esporte/Basquete Publicidade: Descobrir mais Jogos Premier League Treinos Desporto Esportivo Espo</title>
+    <title lang="pt-BR">NBA: Cleveland Cavaliers x Boston Celtics - Ao Vivo Esporte/Basquete terça-feira, 29/12 --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN5.br" start="20261227220000 -0300" stop="20261228003000 -0300">
     <title lang="pt-BR">VT - NHL: Chicago Blackhawks x New York Rangers Esporte/Hóquei sábado, 9/1 --&gt; --&gt;</title>
@@ -6770,7 +6716,7 @@
     <title lang="pt-BR">NFL: Houston Texans x Green Bay Packers - Ao Vivo Esporte/Futebol Americano terça-feira, 5/1 --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227221500 -0300" stop="20261228011500 -0300">
-    <title lang="pt-BR">NFL: New York Giants x Detroit Lions - Ao Vivo Esporte/Futebol Americano terça-feira, 29/12 --&gt; --&gt;</title>
+    <title lang="pt-BR">NFL: New York Giants x Detroit Lions - Ao Vivo Esporte/Futebol Americano Publicidade: Descobrir mais Esportivo TV aberta Portugal Notícias de basquet</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227221500 -0300" stop="20261228011500 -0300">
     <title lang="pt-BR">NFL: Houston Texans x Green Bay Packers - Ao Vivo Esporte/Futebol Americano terça-feira, 5/1 --&gt; --&gt;</title>
@@ -6828,9 +6774,6 @@
   </programme>
   <programme channel="SBTNews.br" start="20261227223000 -0300" stop="20261227233000 -0300">
     <title lang="pt-BR">SBT Repórter News Com linguagem direta e aborda temas variados e de interesse coletivo, programa jornalístico mostra o que acontece no Brasil e no mu</title>
-  </programme>
-  <programme channel="SporTV.br" start="20261227223000 -0300" stop="20261227233000 -0300">
-    <title lang="pt-BR">Jogo das Celebridades Futebol Todas as emoções das partidas do esporte mais popular do planeta.</title>
   </programme>
   <programme channel="SextremeBrazil.br" start="20261227223000 -0300" stop="20261228000000 -0300">
     <title lang="pt-BR">Prontas para um Pouco de Sexo Anal Adults only / 2025 Seja lavando o carro na rua, malhando na academia ou até mesmo se tocando em um estacionamento,</title>
@@ -7003,6 +6946,9 @@
   <programme channel="ESPN2.br" start="20261227230000 -0300" stop="20261228013000 -0300">
     <title lang="pt-BR">NBA: Philadelphia 76ers x Phoenix Suns - Ao Vivo Esporte/Basquete quinta-feira, 31/12 --&gt; --&gt;</title>
   </programme>
+  <programme channel="CNNBrasil.br" start="20261227230000 -0300" stop="20261228020000 -0300">
+    <title lang="pt-BR">All The Best, All The Worst 2026 Special Tom Foreman recapitula todos os melhores e os piores momentos.</title>
+  </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261227230000 -0300" stop="20261228060000 -0300">
     <title lang="pt-BR">ÀS</title>
   </programme>
@@ -7052,7 +6998,7 @@
     <title lang="pt-BR">VT - Bragantino x Coritiba Esporte/Futebol quarta-feira, 6/1 --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227233000 -0300" stop="20261228000000 -0300">
-    <title lang="pt-BR">VT - Santos x Coritiba Esporte/Futebol terça-feira, 29/12 --&gt; --&gt;</title>
+    <title lang="pt-BR">VT - Santos x Coritiba Esporte/Futebol Publicidade: (adsbygoogle = window.adsbygoogle || []).push({}); terça-feira, 29/12 --&gt; --&gt;</title>
   </programme>
   <programme channel="PremiereClubes.br" start="20261227233000 -0300" stop="20261228000000 -0300">
     <title lang="pt-BR">VT - Santos x Coritiba Esporte/Futebol terça-feira, 5/1 --&gt; --&gt;</title>
@@ -7082,7 +7028,7 @@
     <title lang="pt-BR">Premier League Stories Documentário/Esportivo meuguia.TV 5.1.0 - Política de Privacidade (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i</title>
   </programme>
   <programme channel="ESPN2.br" start="20261227233000 -0300" stop="20261228003000 -0300">
-    <title lang="pt-BR">Sportscenter Jornalismo/Esportivo Publicidade: Descobrir mais Produtos New England Patriots Treinos Desporto Esportivo (adsbygoogle = window.adsbygoo</title>
+    <title lang="pt-BR">Sportscenter Jornalismo/Esportivo segunda-feira, 28/12 --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227233000 -0300" stop="20261228003000 -0300">
     <title lang="pt-BR">Dakar Rally 2027 - O Melhor do Dia Esporte/Radical domingo, 10/1 --&gt; --&gt;</title>
@@ -7105,14 +7051,11 @@
   <programme channel="PremiereClubes.br" start="20261227233000 -0300" stop="20261228003000 -0300">
     <title lang="pt-BR">VT - Fluminense x Botafogo Esporte/Futebol sábado, 9/1 --&gt; --&gt;</title>
   </programme>
-  <programme channel="SporTV.br" start="20261227233000 -0300" stop="20261228003000 -0300">
-    <title lang="pt-BR">Jogo das Estrelas Futebol Todas as emoções das partidas do esporte mais popular do planeta.</title>
-  </programme>
   <programme channel="SBTNews.br" start="20261227233000 -0300" stop="20261228004500 -0300">
     <title lang="pt-BR">Masbah! + Cariocou Special</title>
   </programme>
   <programme channel="ESPN3.br" start="20261227233000 -0300" stop="20261228013000 -0300">
-    <title lang="pt-BR">VT - Coventry City x Chelsea Esporte/Futebol Publicidade: Descobrir mais Notícias Premier League Treinos Desporto Esporte (adsbygoogle = window.adsby</title>
+    <title lang="pt-BR">VT - Coventry City x Chelsea Esporte/Futebol segunda-feira, 28/12 --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227233000 -0300" stop="20261228013000 -0300">
     <title lang="pt-BR">VT - Bournemouth x Aston Villa Esporte/Futebol domingo, 3/1 --&gt; --&gt;</title>
@@ -7136,7 +7079,7 @@
     <title lang="pt-BR">NBA: New York Knicks x Portland Trail Blazers - Ao Vivo Esporte/Basquete terça-feira, 5/1 --&gt; --&gt;</title>
   </programme>
   <programme channel="ESPN4.br" start="20261227233000 -0300" stop="20261228020000 -0300">
-    <title lang="pt-BR">VT - Palmeiras x Estudiantes Esporte/Futebol Publicidade: Descobrir mais TV por assinatura Ver Jogos da NFL Futebol Americano (adsbygoogle = window.a</title>
+    <title lang="pt-BR">VT - Palmeiras x Estudiantes Esporte/Futebol segunda-feira, 28/12 --&gt; --&gt;</title>
   </programme>
   <programme channel="TVBrasil.br" start="20261227233000 -0300" stop="20261228020000 -0300">
     <title lang="pt-BR">A Transformação de Canuto Docudrama / 2023 Em uma comunidade mbyá-guarani entre Brasil e Argentina, todos conhecem o nome Canuto: um homem que muitos</title>
