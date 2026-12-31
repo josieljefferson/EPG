@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:21:31.937211-03:00",
+  "generated_at": "2026-12-31T07:45:13.595141-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -59,12 +59,12 @@
   ],
   "channels": {
     "configured": 64,
-    "with_programs": 49
+    "with_programs": 51
   },
   "programs": {
-    "total": 2220,
+    "total": 2405,
     "by_source": {
-      "fallback": 2220
+      "fallback": 2405
     },
     "by_channel": {
       "Band.br": 18,
@@ -75,23 +75,25 @@
       "Cancaonova.br": 29,
       "DiscoveryChannel.br": 34,
       "ESPN.br": 21,
-      "ESPN2.br": 198,
-      "ESPN3.br": 203,
-      "ESPN4.br": 213,
-      "ESPN5.br": 192,
+      "ESPN2.br": 210,
+      "ESPN3.br": 214,
+      "ESPN4.br": 228,
+      "ESPN5.br": 210,
+      "GETV.br": 6,
       "GloboNews.br": 17,
       "GloboSP.br": 25,
       "InvestigacaoDiscovery.br": 36,
       "JovemPanNews.br": 13,
+      "MeioNorte.br": 13,
       "MeioNorteHD.br": 13,
       "Multishow.br": 34,
+      "Playboy.br": 42,
       "PlayboyHD.br": 42,
-      "Premiere2.br": 3,
       "Premiere3.br": 3,
       "Premiere4.br": 3,
       "Premiere6.br": 3,
       "Premiere7.br": 3,
-      "PremiereClubes.br": 290,
+      "PremiereClubes.br": 291,
       "RecordTV.br": 22,
       "RedeGloboTeresina.br": 23,
       "RedeTV.br": 19,
@@ -102,7 +104,6 @@
       "SexyHot.br": 33,
       "Space.br": 22,
       "SporTV.br": 23,
-      "SporTV2.br": 13,
       "SporTV3.br": 11,
       "TNT.br": 30,
       "TVAlvoradaDoSul.br": 23,
@@ -111,17 +112,18 @@
       "TVCidadeVerde.br": 17,
       "TVClube.br": 23,
       "TVCultura.br": 59,
-      "TVJustica.br": 61,
+      "TVJustica.br": 62,
       "TVSenado.br": 128,
       "VenusTV.br": 18,
       "Viva.br": 31,
-      "sexprive-brasileirinhas.br": 35
+      "sexprive-brasileirinhas.br": 35,
+      "tv.assembleia.piaui.br": 82
     }
   },
   "attempts": {
-    "total": 218,
-    "successful": 98,
-    "failed": 120
+    "total": 212,
+    "successful": 102,
+    "failed": 110
   },
   "files": {
     "epg": "output/epg.xml",
@@ -335,21 +337,10 @@
       "date": "2026-12-31",
       "source": "alepi",
       "priority": 3,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 82,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "channel_id": "tv.assembleia.piaui.br",
-      "channel_name": "TV ASSEMBLEIA PI",
-      "date": "2026-12-31",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/tv-assembleia-pi: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "tv.assembleia.piaui.br",
@@ -379,21 +370,10 @@
       "date": "2027-01-01",
       "source": "alepi",
       "priority": 3,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 82,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "channel_id": "tv.assembleia.piaui.br",
-      "channel_name": "TV ASSEMBLEIA PI",
-      "date": "2027-01-01",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/tv-assembleia-pi: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "BandSports.br",
@@ -511,32 +491,10 @@
       "date": "2026-12-31",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 6,
       "url": "https://mi.tv/br/canais/ge-tv",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "GETV.br",
-      "channel_name": "GE TV",
-      "date": "2026-12-31",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/ge-tv: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "GETV.br",
-      "channel_name": "GE TV",
-      "date": "2026-12-31",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/ge-tv: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "GETV.br",
@@ -544,32 +502,10 @@
       "date": "2027-01-01",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 6,
       "url": "https://mi.tv/br/canais/ge-tv",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "GETV.br",
-      "channel_name": "GE TV",
-      "date": "2027-01-01",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/ge-tv: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "GETV.br",
-      "channel_name": "GE TV",
-      "date": "2027-01-01",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/ge-tv: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "NSports.br",
@@ -643,10 +579,32 @@
       "date": "2026-12-31",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 3,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/premiere-2",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "Premiere2.br",
+      "channel_name": "PREMIERE 2",
+      "date": "2026-12-31",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/premiere-2: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+    },
+    {
+      "channel_id": "Premiere2.br",
+      "channel_name": "PREMIERE 2",
+      "date": "2026-12-31",
+      "source": "meuguia",
+      "priority": 4,
+      "success": false,
+      "programs": 0,
+      "url": "https://meuguia.tv",
+      "error": "https://meuguia.tv/programacao/canal/premiere-2: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
     },
     {
       "channel_id": "Premiere2.br",
@@ -654,10 +612,32 @@
       "date": "2027-01-01",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 3,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/premiere-2",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "Premiere2.br",
+      "channel_name": "PREMIERE 2",
+      "date": "2027-01-01",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/premiere-2: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+    },
+    {
+      "channel_id": "Premiere2.br",
+      "channel_name": "PREMIERE 2",
+      "date": "2027-01-01",
+      "source": "meuguia",
+      "priority": 4,
+      "success": false,
+      "programs": 0,
+      "url": "https://meuguia.tv",
+      "error": "https://meuguia.tv/programacao/canal/premiere-2: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
     },
     {
       "channel_id": "Premiere3.br",
@@ -907,10 +887,32 @@
       "date": "2026-12-31",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 13,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/sportv-2",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "SporTV2.br",
+      "channel_name": "SPORTV 2",
+      "date": "2026-12-31",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/sportv-2: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+    },
+    {
+      "channel_id": "SporTV2.br",
+      "channel_name": "SPORTV 2",
+      "date": "2026-12-31",
+      "source": "meuguia",
+      "priority": 4,
+      "success": false,
+      "programs": 0,
+      "url": "https://meuguia.tv",
+      "error": "https://meuguia.tv/programacao/canal/sportv-2: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
     },
     {
       "channel_id": "SporTV2.br",
@@ -918,10 +920,32 @@
       "date": "2027-01-01",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 13,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/sportv-2",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "SporTV2.br",
+      "channel_name": "SPORTV 2",
+      "date": "2027-01-01",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/sportv-2: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+    },
+    {
+      "channel_id": "SporTV2.br",
+      "channel_name": "SPORTV 2",
+      "date": "2027-01-01",
+      "source": "meuguia",
+      "priority": 4,
+      "success": false,
+      "programs": 0,
+      "url": "https://meuguia.tv",
+      "error": "https://meuguia.tv/programacao/canal/sportv-2: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
     },
     {
       "channel_id": "SporTV3.br",
@@ -1831,32 +1855,10 @@
       "date": "2026-12-31",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 13,
       "url": "https://mi.tv/br/canais/meio-norte",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "MeioNorte.br",
-      "channel_name": "MEIO NORTE",
-      "date": "2026-12-31",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/meio-norte: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "MeioNorte.br",
-      "channel_name": "MEIO NORTE",
-      "date": "2026-12-31",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/meio-norte: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "MeioNorte.br",
@@ -1864,32 +1866,10 @@
       "date": "2027-01-01",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 13,
       "url": "https://mi.tv/br/canais/meio-norte",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "MeioNorte.br",
-      "channel_name": "MEIO NORTE",
-      "date": "2027-01-01",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/meio-norte: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "MeioNorte.br",
-      "channel_name": "MEIO NORTE",
-      "date": "2027-01-01",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/meio-norte: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "MeioNorteHD.br",
@@ -1919,32 +1899,10 @@
       "date": "2026-12-31",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 42,
       "url": "https://mi.tv/br/canais/playboy",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Playboy.br",
-      "channel_name": "PLAYBOY",
-      "date": "2026-12-31",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/playboy: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "Playboy.br",
-      "channel_name": "PLAYBOY",
-      "date": "2026-12-31",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/playboy: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Playboy.br",
@@ -1952,32 +1910,10 @@
       "date": "2027-01-01",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 42,
       "url": "https://mi.tv/br/canais/playboy",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Playboy.br",
-      "channel_name": "PLAYBOY",
-      "date": "2027-01-01",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/playboy: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "Playboy.br",
-      "channel_name": "PLAYBOY",
-      "date": "2027-01-01",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/playboy: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "PlayboyHD.br",
@@ -2074,7 +2010,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 198,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2107,7 +2043,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 198,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2140,7 +2076,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 203,
+      "programs": 214,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2173,7 +2109,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 203,
+      "programs": 214,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2206,7 +2142,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 213,
+      "programs": 228,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2239,7 +2175,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 213,
+      "programs": 228,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2272,7 +2208,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 192,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2305,7 +2241,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 192,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2338,7 +2274,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 290,
+      "programs": 291,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2371,7 +2307,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 290,
+      "programs": 291,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2404,7 +2340,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 61,
+      "programs": 62,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
@@ -2437,7 +2373,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 61,
+      "programs": 62,
       "url": "https://meuguia.tv/programacao/canal/JUS",
       "error": ""
     },
