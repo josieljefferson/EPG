@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:46:27.920602-03:00",
+  "generated_at": "2027-01-01T08:08:11.896370-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -59,12 +59,12 @@
   ],
   "channels": {
     "configured": 64,
-    "with_programs": 52
+    "with_programs": 53
   },
   "programs": {
-    "total": 2355,
+    "total": 2423,
     "by_source": {
-      "fallback": 2355
+      "fallback": 2423
     },
     "by_channel": {
       "Band.br": 19,
@@ -75,10 +75,10 @@
       "Cancaonova.br": 34,
       "DiscoveryChannel.br": 32,
       "ESPN.br": 22,
-      "ESPN2.br": 201,
-      "ESPN3.br": 198,
-      "ESPN4.br": 214,
-      "ESPN5.br": 197,
+      "ESPN2.br": 210,
+      "ESPN3.br": 210,
+      "ESPN4.br": 228,
+      "ESPN5.br": 210,
       "GETV.br": 6,
       "GloboNews.br": 16,
       "GloboSP.br": 24,
@@ -91,9 +91,10 @@
       "PlayboyHD.br": 45,
       "Premiere2.br": 3,
       "Premiere3.br": 3,
+      "Premiere4.br": 3,
       "Premiere6.br": 3,
       "Premiere7.br": 3,
-      "PremiereClubes.br": 290,
+      "PremiereClubes.br": 291,
       "RecordTV.br": 25,
       "RedeGloboTeresina.br": 22,
       "RedeTV.br": 19,
@@ -114,7 +115,7 @@
       "TVClube.br": 22,
       "TVCultura.br": 60,
       "TVJustica.br": 45,
-      "TVSenado.br": 105,
+      "TVSenado.br": 121,
       "VenusTV.br": 18,
       "Viva.br": 30,
       "sexprive-brasileirinhas.br": 36,
@@ -122,9 +123,9 @@
     }
   },
   "attempts": {
-    "total": 208,
-    "successful": 104,
-    "failed": 104
+    "total": 204,
+    "successful": 106,
+    "failed": 98
   },
   "files": {
     "epg": "output/epg.xml",
@@ -624,32 +625,10 @@
       "date": "2027-01-01",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 3,
       "url": "https://mi.tv/br/canais/premiere-4",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Premiere4.br",
-      "channel_name": "PREMIERE 4",
-      "date": "2027-01-01",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/premiere-4: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "Premiere4.br",
-      "channel_name": "PREMIERE 4",
-      "date": "2027-01-01",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/premiere-4: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Premiere4.br",
@@ -657,32 +636,10 @@
       "date": "2027-01-02",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 3,
       "url": "https://mi.tv/br/canais/premiere-4",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Premiere4.br",
-      "channel_name": "PREMIERE 4",
-      "date": "2027-01-02",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/premiere-4: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
-    },
-    {
-      "channel_id": "Premiere4.br",
-      "channel_name": "PREMIERE 4",
-      "date": "2027-01-02",
-      "source": "meuguia",
-      "priority": 4,
-      "success": false,
-      "programs": 0,
-      "url": "https://meuguia.tv",
-      "error": "https://meuguia.tv/programacao/canal/premiere-4: nenhum programa; https://meuguia.tv/programacao: nenhum programa; https://meuguia.tv: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Premiere5.br",
@@ -1967,7 +1924,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 201,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2000,7 +1957,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 201,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES2",
       "error": ""
     },
@@ -2033,7 +1990,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 198,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2066,7 +2023,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 198,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES3",
       "error": ""
     },
@@ -2099,7 +2056,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 214,
+      "programs": 228,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2132,7 +2089,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 214,
+      "programs": 228,
       "url": "https://meuguia.tv/programacao/canal/ES4",
       "error": ""
     },
@@ -2165,7 +2122,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 197,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2198,7 +2155,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 197,
+      "programs": 210,
       "url": "https://meuguia.tv/programacao/canal/ES5",
       "error": ""
     },
@@ -2231,7 +2188,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 290,
+      "programs": 291,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2264,7 +2221,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 290,
+      "programs": 291,
       "url": "https://meuguia.tv/programacao/canal/121",
       "error": ""
     },
@@ -2363,7 +2320,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 105,
+      "programs": 121,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
@@ -2396,7 +2353,7 @@
       "source": "meuguia",
       "priority": 4,
       "success": true,
-      "programs": 105,
+      "programs": 121,
       "url": "https://meuguia.tv/programacao/canal/SEN",
       "error": ""
     },
